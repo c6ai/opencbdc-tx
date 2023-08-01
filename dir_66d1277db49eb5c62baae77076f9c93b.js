@@ -13,5 +13,5 @@ var dir_66d1277db49eb5c62baae77076f9c93b =
     [ "size_serializer.hpp", "size__serializer_8hpp.html", "size__serializer_8hpp" ],
     [ "stream_serializer.cpp", "stream__serializer_8cpp.html", null ],
     [ "stream_serializer.hpp", "stream__serializer_8hpp.html", "stream__serializer_8hpp" ],
-    [ "serialization/util.hpp", "serialization_2util_8hpp.html", "serialization_2util_8hpp" ]
+    [ "util/serialization/util.hpp", "util_2serialization_2util_8hpp.html", "util_2serialization_2util_8hpp" ]
 ];

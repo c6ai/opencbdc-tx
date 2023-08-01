@@ -9,5 +9,7 @@ var searchData=
   ['buffer_2ecpp_6',['buffer.cpp',['../buffer_8cpp.html',1,'']]],
   ['buffer_2ehpp_7',['buffer.hpp',['../buffer_8hpp.html',1,'']]],
   ['buffer_5fserializer_2ecpp_8',['buffer_serializer.cpp',['../buffer__serializer_8cpp.html',1,'']]],
-  ['buffer_5fserializer_2ehpp_9',['buffer_serializer.hpp',['../buffer__serializer_8hpp.html',1,'']]]
+  ['buffer_5fserializer_2ehpp_9',['buffer_serializer.hpp',['../buffer__serializer_8hpp.html',1,'']]],
+  ['impl_2ecpp_10',['impl.cpp',['../broker_2impl_8cpp.html',1,'']]],
+  ['impl_2ehpp_11',['impl.hpp',['../broker_2impl_8hpp.html',1,'']]]
 ];

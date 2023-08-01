@@ -11,9 +11,9 @@ var dir_20313246900f1d787b7e9503dd0cf3b2 =
     [ "node.cpp", "node_8cpp.html", null ],
     [ "node.hpp", "node_8hpp.html", "node_8hpp" ],
     [ "rpc_server.hpp", "rpc__server_8hpp.html", "rpc__server_8hpp" ],
-    [ "serialization.cpp", "serialization_8cpp.html", null ],
-    [ "serialization.hpp", "serialization_8hpp.html", "serialization_8hpp" ],
+    [ "util/raft/serialization.cpp", "util_2raft_2serialization_8cpp.html", null ],
+    [ "util/raft/serialization.hpp", "util_2raft_2serialization_8hpp.html", "util_2raft_2serialization_8hpp" ],
     [ "state_manager.cpp", "state__manager_8cpp.html", "state__manager_8cpp" ],
     [ "state_manager.hpp", "state__manager_8hpp.html", "state__manager_8hpp" ],
-    [ "raft/util.hpp", "raft_2util_8hpp.html", "raft_2util_8hpp" ]
+    [ "util/raft/util.hpp", "util_2raft_2util_8hpp.html", "util_2raft_2util_8hpp" ]
 ];
