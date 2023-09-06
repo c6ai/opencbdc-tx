@@ -6,5 +6,5 @@ var dir_3cce81556147031cc47c784f481d4a07 =
     [ "runtime_locking_shard", "dir_2e2d49313e3dab3a02fcb260799cda26.html", "dir_2e2d49313e3dab3a02fcb260799cda26" ],
     [ "ticket_machine", "dir_aa7614aa355ac2217be3fbe73df0725a.html", "dir_aa7614aa355ac2217be3fbe73df0725a" ],
     [ "util.cpp", "util_8cpp.html", "util_8cpp" ],
-    [ "parsec/util.hpp", "parsec_2util_8hpp.html", "parsec_2util_8hpp" ]
+    [ "util.hpp", "parsec_2util_8hpp.html", "parsec_2util_8hpp" ]
 ];

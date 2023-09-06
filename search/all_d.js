@@ -13,6 +13,6 @@ var searchData=
   ['not_5fcommitted_10',['not_committed',['../namespacecbdc_1_1parsec_1_1runtime__locking__shard.html#a967978c3b1fa292a0bca5d8687c97deea6b36d0ce901efc15bc02658baf68a6f5',1,'cbdc::parsec::runtime_locking_shard']]],
   ['not_5fprepared_11',['not_prepared',['../namespacecbdc_1_1parsec_1_1runtime__locking__shard.html#a967978c3b1fa292a0bca5d8687c97deeae4e252069247b24439c82292f71fac8c',1,'cbdc::parsec::runtime_locking_shard::not_prepared'],['../classcbdc_1_1parsec_1_1broker_1_1interface.html#aa376a0f5760fd2cba521620a7af84901ae4e252069247b24439c82292f71fac8c',1,'cbdc::parsec::broker::interface::not_prepared']]],
   ['null_12',['null',['../structcbdc_1_1hashing_1_1null.html',1,'cbdc::hashing']]],
-  ['null_5fstream_13',['null_stream',['../classcbdc_1_1logging_1_1null__stream.html',1,'cbdc::logging::null_stream'],['../classcbdc_1_1logging_1_1null__stream.html#a2e37a21c5b7d6b3d7b1e66c957b54fdf',1,'cbdc::logging::null_stream::null_stream()']]],
-  ['nuraft_5fserializer_14',['nuraft_serializer',['../classcbdc_1_1nuraft__serializer.html',1,'cbdc::nuraft_serializer'],['../classcbdc_1_1nuraft__serializer.html#ac06245079c91671ed578f871dd50336c',1,'cbdc::nuraft_serializer::nuraft_serializer()']]]
+  ['null_5fstream_13',['null_stream',['../classcbdc_1_1logging_1_1null__stream.html#a2e37a21c5b7d6b3d7b1e66c957b54fdf',1,'cbdc::logging::null_stream::null_stream()'],['../classcbdc_1_1logging_1_1null__stream.html',1,'cbdc::logging::null_stream']]],
+  ['nuraft_5fserializer_14',['nuraft_serializer',['../classcbdc_1_1nuraft__serializer.html#ac06245079c91671ed578f871dd50336c',1,'cbdc::nuraft_serializer::nuraft_serializer()'],['../classcbdc_1_1nuraft__serializer.html',1,'cbdc::nuraft_serializer']]]
 ];
