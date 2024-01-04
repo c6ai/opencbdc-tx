@@ -15,10 +15,10 @@ var namespacecbdc_1_1rpc =
     [ "server", "classcbdc_1_1rpc_1_1server.html", "classcbdc_1_1rpc_1_1server" ],
     [ "tcp_client", "classcbdc_1_1rpc_1_1tcp__client.html", "classcbdc_1_1rpc_1_1tcp__client" ],
     [ "tcp_server", "classcbdc_1_1rpc_1_1tcp__server.html", "classcbdc_1_1rpc_1_1tcp__server" ],
-    [ "async_tcp_server", "namespacecbdc_1_1rpc.html#a2362509a0745b70dc92eef446b219fab", null ],
-    [ "blocking_tcp_server", "namespacecbdc_1_1rpc.html#ac4914b6c1967fc43e5dd594d32f01fe0", null ],
-    [ "raw_async_server", "namespacecbdc_1_1rpc.html#a0676ea8a33bf3ce94f8372a75013ca56", null ],
-    [ "request_id_type", "namespacecbdc_1_1rpc.html#a7b251a7fdd685027cc4fe9dc11b4c78c", null ],
+    [ "async_tcp_server", "namespacecbdc_1_1rpc.html#a84f857e8b59ece00b9a94037485466a5", null ],
+    [ "blocking_tcp_server", "namespacecbdc_1_1rpc.html#a0f5e10b9f6574da99421ad6d61dca869", null ],
+    [ "raw_async_server", "namespacecbdc_1_1rpc.html#a367a88d55222a5f25ad436da964faa86", null ],
+    [ "request_id_type", "namespacecbdc_1_1rpc.html#ab710059e79e577cf0797bce4951f65d7", null ],
     [ "handler_type", "namespacecbdc_1_1rpc.html#a99de594296f8d84984dc7cf1506d72a9", [
       [ "blocking", "namespacecbdc_1_1rpc.html#a99de594296f8d84984dc7cf1506d72a9a14343966a1d7dce7526e57cf2206d19d", null ],
       [ "async", "namespacecbdc_1_1rpc.html#a99de594296f8d84984dc7cf1506d72a9a0df93e34273b367bb63bad28c94c78d5", null ]

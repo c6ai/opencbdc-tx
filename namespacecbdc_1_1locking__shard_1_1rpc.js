@@ -9,10 +9,10 @@ var namespacecbdc_1_1locking__shard_1_1rpc =
     [ "status_server", "classcbdc_1_1locking__shard_1_1rpc_1_1status__server.html", "classcbdc_1_1locking__shard_1_1rpc_1_1status__server" ],
     [ "tx_status_request", "structcbdc_1_1locking__shard_1_1rpc_1_1tx__status__request.html", "structcbdc_1_1locking__shard_1_1rpc_1_1tx__status__request" ],
     [ "uhs_status_request", "structcbdc_1_1locking__shard_1_1rpc_1_1uhs__status__request.html", "structcbdc_1_1locking__shard_1_1rpc_1_1uhs__status__request" ],
-    [ "apply_params", "namespacecbdc_1_1locking__shard_1_1rpc.html#aaaff61fe8a68e9ed65d1d8fd701ce28c", null ],
-    [ "lock_params", "namespacecbdc_1_1locking__shard_1_1rpc.html#a181fc31ce65e1aad0ac5fddd6e9fbd9d", null ],
-    [ "lock_response", "namespacecbdc_1_1locking__shard_1_1rpc.html#a47e8ecf1f3ddd50964b4eecfacb88a77", null ],
-    [ "response", "namespacecbdc_1_1locking__shard_1_1rpc.html#a1c2bfbb53cc268d9ee024478da57eadc", null ],
-    [ "status_request", "namespacecbdc_1_1locking__shard_1_1rpc.html#ac282deba68be53096a49f4d5b0136edd", null ],
-    [ "status_response", "namespacecbdc_1_1locking__shard_1_1rpc.html#ace1eacb2ee8125c6e3d56cc877b0c8c9", null ]
+    [ "apply_params", "namespacecbdc_1_1locking__shard_1_1rpc.html#a759aa604775c10446e141057455fa036", null ],
+    [ "lock_params", "namespacecbdc_1_1locking__shard_1_1rpc.html#a1355fcac44056811939dbbaa57aa495c", null ],
+    [ "lock_response", "namespacecbdc_1_1locking__shard_1_1rpc.html#ab55f8f475369820347e8f8fb5857ebdb", null ],
+    [ "response", "namespacecbdc_1_1locking__shard_1_1rpc.html#a37fe82e1c6e007601d1d777d0f25f8e5", null ],
+    [ "status_request", "namespacecbdc_1_1locking__shard_1_1rpc.html#ae1d6757b4795a6f82fd396b4a2127a71", null ],
+    [ "status_response", "namespacecbdc_1_1locking__shard_1_1rpc.html#aba55664625cf2257cbd0c37ecea1bc7c", null ]
 ];

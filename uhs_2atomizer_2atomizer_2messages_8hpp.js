@@ -8,6 +8,6 @@ var uhs_2atomizer_2atomizer_2messages_8hpp =
     [ "cbdc::atomizer::get_block_request", "structcbdc_1_1atomizer_1_1get__block__request.html", "structcbdc_1_1atomizer_1_1get__block__request" ],
     [ "cbdc::atomizer::make_block_response", "structcbdc_1_1atomizer_1_1make__block__response.html", "structcbdc_1_1atomizer_1_1make__block__response" ],
     [ "cbdc::atomizer::get_block_response", "structcbdc_1_1atomizer_1_1get__block__response.html", "structcbdc_1_1atomizer_1_1get__block__response" ],
-    [ "errors", "uhs_2atomizer_2atomizer_2messages_8hpp.html#a79be2e465ad97592840bd36713b943f2", null ],
-    [ "request", "uhs_2atomizer_2atomizer_2messages_8hpp.html#a20d57ae6b94122f8978b4aa197475f3a", null ]
+    [ "errors", "uhs_2atomizer_2atomizer_2messages_8hpp.html#aeeb37efb7218777f5a2b9d11f02e4bf0", null ],
+    [ "request", "uhs_2atomizer_2atomizer_2messages_8hpp.html#a746ce57718c4f69826a44f7995d51b30", null ]
 ];

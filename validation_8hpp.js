@@ -3,7 +3,7 @@ var validation_8hpp =
     [ "cbdc::transaction::validation::input_error", "structcbdc_1_1transaction_1_1validation_1_1input__error.html", "structcbdc_1_1transaction_1_1validation_1_1input__error" ],
     [ "cbdc::transaction::validation::witness_error", "structcbdc_1_1transaction_1_1validation_1_1witness__error.html", "structcbdc_1_1transaction_1_1validation_1_1witness__error" ],
     [ "cbdc::transaction::validation::output_error", "structcbdc_1_1transaction_1_1validation_1_1output__error.html", "structcbdc_1_1transaction_1_1validation_1_1output__error" ],
-    [ "tx_error", "validation_8hpp.html#a9c63fef3ddf86ea9789138a54dc6cf31", null ],
+    [ "tx_error", "validation_8hpp.html#a21c9e226f0a434e6f3de9b5052c5dfaa", null ],
     [ "input_error_code", "validation_8hpp.html#af8901b9a4704070452981bca3ab05fbb", [
       [ "duplicate", "validation_8hpp.html#af8901b9a4704070452981bca3ab05fbba24f1b0a79473250c195c7fb84e393392", null ],
       [ "data_error", "validation_8hpp.html#af8901b9a4704070452981bca3ab05fbbace29e8f64e6faa54eea929ee7b698c7f", null ]

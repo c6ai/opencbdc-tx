@@ -1,7 +1,7 @@
 var classcbdc_1_1watchtower_1_1async__client =
 [
-    [ "best_block_height_handler_t", "classcbdc_1_1watchtower_1_1async__client.html#a4cd824acc46c3983cf8c49f9e9e760ce", null ],
-    [ "status_update_response_handler_t", "classcbdc_1_1watchtower_1_1async__client.html#aa9bc259c4b849014a5252f83c0c25f6b", null ],
+    [ "best_block_height_handler_t", "classcbdc_1_1watchtower_1_1async__client.html#ac048379a85530fb4dd6f404dea054c62", null ],
+    [ "status_update_response_handler_t", "classcbdc_1_1watchtower_1_1async__client.html#af4be0633afab4c71908e8bf5c2e1309f", null ],
     [ "async_client", "classcbdc_1_1watchtower_1_1async__client.html#a0405829dddc6688e0a2cc62f0fbc1c20", null ],
     [ "async_client", "classcbdc_1_1watchtower_1_1async__client.html#a97687b57dc1b93550086fc44071987cb", null ],
     [ "~async_client", "classcbdc_1_1watchtower_1_1async__client.html#a78b51a0c7be19e0261cb8904df877c16", null ],

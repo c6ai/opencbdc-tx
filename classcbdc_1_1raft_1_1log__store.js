@@ -1,6 +1,6 @@
 var classcbdc_1_1raft_1_1log__store =
 [
-    [ "log_entries_t", "classcbdc_1_1raft_1_1log__store.html#ab293bab82bc3c14410449fe7751867d7", null ],
+    [ "log_entries_t", "classcbdc_1_1raft_1_1log__store.html#ac164d8af9130608ebe89d1a31fb73fde", null ],
     [ "log_store", "classcbdc_1_1raft_1_1log__store.html#ac8d89e8669625c066a4c9990270ad92b", null ],
     [ "~log_store", "classcbdc_1_1raft_1_1log__store.html#a3c63461fe8cb0af63f11d0cb536af382", null ],
     [ "log_store", "classcbdc_1_1raft_1_1log__store.html#a008ea9702a76d566633f983a37685bae", null ],

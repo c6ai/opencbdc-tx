@@ -6,9 +6,9 @@ var namespacecbdc_1_1raft =
     [ "log_store", "classcbdc_1_1raft_1_1log__store.html", "classcbdc_1_1raft_1_1log__store" ],
     [ "node", "classcbdc_1_1raft_1_1node.html", "classcbdc_1_1raft_1_1node" ],
     [ "state_manager", "classcbdc_1_1raft_1_1state__manager.html", "classcbdc_1_1raft_1_1state__manager" ],
-    [ "callback_type", "namespacecbdc_1_1raft.html#a43ab09dff479a0cd2cf72256d65295f6", null ],
-    [ "data_slice", "namespacecbdc_1_1raft.html#a535d45392fdd81eb0f801d899069b17d", null ],
-    [ "result_type", "namespacecbdc_1_1raft.html#ada468dc15caf7e9e9de46079203d7059", null ],
+    [ "callback_type", "namespacecbdc_1_1raft.html#af8425220b7e5177d7e9fa33a68c0982f", null ],
+    [ "data_slice", "namespacecbdc_1_1raft.html#a8f36d02bedcf16e398b0e40da0669060", null ],
+    [ "result_type", "namespacecbdc_1_1raft.html#a37e597425d929b3492bc6c2a6452204d", null ],
     [ "log_level", "namespacecbdc_1_1raft.html#a90ce1bef3a0a2ff31a408bd8178818d8", [
       [ "trace", "namespacecbdc_1_1raft.html#a90ce1bef3a0a2ff31a408bd8178818d8a04a75036e9d520bb983c5ed03b8d0182", null ],
       [ "debug", "namespacecbdc_1_1raft.html#a90ce1bef3a0a2ff31a408bd8178818d8aad42f6697b035b7580e4fef93be20b4d", null ],

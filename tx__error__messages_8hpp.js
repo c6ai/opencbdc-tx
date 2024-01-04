@@ -6,7 +6,7 @@ var tx__error__messages_8hpp =
     [ "cbdc::watchtower::tx_error_incomplete", "structcbdc_1_1watchtower_1_1tx__error__incomplete.html", "structcbdc_1_1watchtower_1_1tx__error__incomplete" ],
     [ "cbdc::watchtower::tx_error_inputs_spent", "classcbdc_1_1watchtower_1_1tx__error__inputs__spent.html", "classcbdc_1_1watchtower_1_1tx__error__inputs__spent" ],
     [ "cbdc::watchtower::tx_error", "classcbdc_1_1watchtower_1_1tx__error.html", "classcbdc_1_1watchtower_1_1tx__error" ],
-    [ "tx_error_info", "tx__error__messages_8hpp.html#aefb2087a88f00d5a38ccc99320a6b17f", null ],
+    [ "tx_error_info", "tx__error__messages_8hpp.html#a18bcf294ba033704661d9ac9ec19ea77", null ],
     [ "operator<<", "tx__error__messages_8hpp.html#ad7c5012dd196d65fb5a53ac8ea404edf", null ],
     [ "operator<<", "tx__error__messages_8hpp.html#ae53dc08b137cdcf3e229d47111516a88", null ],
     [ "operator<<", "tx__error__messages_8hpp.html#aec8a26d8c1d4744a0a9bdcb11babe592", null ],

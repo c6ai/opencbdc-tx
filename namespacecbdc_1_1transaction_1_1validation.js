@@ -3,7 +3,7 @@ var namespacecbdc_1_1transaction_1_1validation =
     [ "input_error", "structcbdc_1_1transaction_1_1validation_1_1input__error.html", "structcbdc_1_1transaction_1_1validation_1_1input__error" ],
     [ "output_error", "structcbdc_1_1transaction_1_1validation_1_1output__error.html", "structcbdc_1_1transaction_1_1validation_1_1output__error" ],
     [ "witness_error", "structcbdc_1_1transaction_1_1validation_1_1witness__error.html", "structcbdc_1_1transaction_1_1validation_1_1witness__error" ],
-    [ "tx_error", "namespacecbdc_1_1transaction_1_1validation.html#a9c63fef3ddf86ea9789138a54dc6cf31", null ],
+    [ "tx_error", "namespacecbdc_1_1transaction_1_1validation.html#a21c9e226f0a434e6f3de9b5052c5dfaa", null ],
     [ "input_error_code", "namespacecbdc_1_1transaction_1_1validation.html#af8901b9a4704070452981bca3ab05fbb", [
       [ "duplicate", "namespacecbdc_1_1transaction_1_1validation.html#af8901b9a4704070452981bca3ab05fbba24f1b0a79473250c195c7fb84e393392", null ],
       [ "data_error", "namespacecbdc_1_1transaction_1_1validation.html#af8901b9a4704070452981bca3ab05fbbace29e8f64e6faa54eea929ee7b698c7f", null ]

@@ -1,6 +1,6 @@
 var classcbdc_1_1rpc_1_1json__rpc__http__server =
 [
-    [ "handler_callback_type", "classcbdc_1_1rpc_1_1json__rpc__http__server.html#a43c6e34eb7de951750905afd3cd7a01c", null ],
+    [ "handler_callback_type", "classcbdc_1_1rpc_1_1json__rpc__http__server.html#ad7b1b62ba9c12ba2a8e7321f666da333", null ],
     [ "result_callback_type", "classcbdc_1_1rpc_1_1json__rpc__http__server.html#ae61285948f80c087a0472012e6b773e2", null ],
     [ "json_rpc_http_server", "classcbdc_1_1rpc_1_1json__rpc__http__server.html#aa83bcc0daf5e97a7613ab07e2d6aed62", null ],
     [ "~json_rpc_http_server", "classcbdc_1_1rpc_1_1json__rpc__http__server.html#ab0566502c5229c69cd419027e767e56f", null ],

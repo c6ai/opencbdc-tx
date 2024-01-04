@@ -13,6 +13,6 @@ var namespacecbdc_1_1atomizer =
     [ "prune_request", "structcbdc_1_1atomizer_1_1prune__request.html", "structcbdc_1_1atomizer_1_1prune__request" ],
     [ "state_machine", "classcbdc_1_1atomizer_1_1state__machine.html", "classcbdc_1_1atomizer_1_1state__machine" ],
     [ "tx_notify_request", "structcbdc_1_1atomizer_1_1tx__notify__request.html", "structcbdc_1_1atomizer_1_1tx__notify__request" ],
-    [ "errors", "namespacecbdc_1_1atomizer.html#a79be2e465ad97592840bd36713b943f2", null ],
-    [ "request", "namespacecbdc_1_1atomizer.html#a20d57ae6b94122f8978b4aa197475f3a", null ]
+    [ "errors", "namespacecbdc_1_1atomizer.html#aeeb37efb7218777f5a2b9d11f02e4bf0", null ],
+    [ "request", "namespacecbdc_1_1atomizer.html#a746ce57718c4f69826a44f7995d51b30", null ]
 ];

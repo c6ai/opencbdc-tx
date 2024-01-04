@@ -1,9 +1,9 @@
 var classcbdc_1_1coordinator_1_1distributed__tx =
 [
-    [ "commit_cb_t", "classcbdc_1_1coordinator_1_1distributed__tx.html#a4fdcfdfbbde60688fb98e47d31a26c6d", null ],
+    [ "commit_cb_t", "classcbdc_1_1coordinator_1_1distributed__tx.html#ac450c7f6bfb87a2ff61b0fbcf4973662", null ],
     [ "discard_cb_t", "classcbdc_1_1coordinator_1_1distributed__tx.html#a185336cd9e7170ef16b0ea1dac791228", null ],
     [ "done_cb_t", "classcbdc_1_1coordinator_1_1distributed__tx.html#ae84506a65e497c4984de423c4a5a905c", null ],
-    [ "prepare_cb_t", "classcbdc_1_1coordinator_1_1distributed__tx.html#ab5251a73ee1ccba861e3c942351a7a37", null ],
+    [ "prepare_cb_t", "classcbdc_1_1coordinator_1_1distributed__tx.html#ab224ce2a5e57c82789c01d4ff7fe23d0", null ],
     [ "dtx_state", "classcbdc_1_1coordinator_1_1distributed__tx.html#a71d5d6ecc78a28643c788acad88d506f", [
       [ "start", "classcbdc_1_1coordinator_1_1distributed__tx.html#a71d5d6ecc78a28643c788acad88d506faea2b2676c28c0db26d39331a336c6b92", null ],
       [ "prepare", "classcbdc_1_1coordinator_1_1distributed__tx.html#a71d5d6ecc78a28643c788acad88d506fa0ee63ccea22773b7b711a299adc32792", null ],

@@ -3,7 +3,7 @@ var namespacecbdc_1_1config =
     [ "defaults", "namespacecbdc_1_1config_1_1defaults.html", null ],
     [ "options", "structcbdc_1_1config_1_1options.html", "structcbdc_1_1config_1_1options" ],
     [ "parser", "classcbdc_1_1config_1_1parser.html", "classcbdc_1_1config_1_1parser" ],
-    [ "shard_range_t", "namespacecbdc_1_1config.html#a4d20b83b741e21bdddd4a5cbc95e42a8", null ],
+    [ "shard_range_t", "namespacecbdc_1_1config.html#af3da3ae68c22f2752249fe1c86524040", null ],
     [ "check_options", "namespacecbdc_1_1config.html#a07d2b72eb67ab0fb8041eedcc392d2b1", null ],
     [ "get_archiver_db_key", "namespacecbdc_1_1config.html#a3589dc0d77cd09d6fa1610f0cba4db0a", null ],
     [ "get_archiver_endpoint_key", "namespacecbdc_1_1config.html#a24eb93a145de7af7bdd7411f3e754533", null ],

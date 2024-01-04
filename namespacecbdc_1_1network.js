@@ -7,9 +7,9 @@ var namespacecbdc_1_1network =
     [ "socket_selector", "classcbdc_1_1network_1_1socket__selector.html", "classcbdc_1_1network_1_1socket__selector" ],
     [ "tcp_listener", "classcbdc_1_1network_1_1tcp__listener.html", "classcbdc_1_1network_1_1tcp__listener" ],
     [ "tcp_socket", "classcbdc_1_1network_1_1tcp__socket.html", "classcbdc_1_1network_1_1tcp__socket" ],
-    [ "endpoint_t", "namespacecbdc_1_1network.html#a476d6920145a8621fe214be840f79a35", null ],
-    [ "ip_address", "namespacecbdc_1_1network.html#a1f0c26822c339b5061990d1e4663d2ba", null ],
-    [ "packet_handler_t", "namespacecbdc_1_1network.html#a16b985d0607669909bf03144fcdb8416", null ],
-    [ "peer_id_t", "namespacecbdc_1_1network.html#a57df8b58648c577d8b17e340782679f6", null ],
-    [ "port_number_t", "namespacecbdc_1_1network.html#a3d97c6acb22c72817b39c49718e91747", null ]
+    [ "endpoint_t", "namespacecbdc_1_1network.html#ae5ea439b47996a42315df20cc843906a", null ],
+    [ "ip_address", "namespacecbdc_1_1network.html#a9f5636802f5eada1c0bc03c0b8c972c8", null ],
+    [ "packet_handler_t", "namespacecbdc_1_1network.html#a8af4ceec735d8916478638db560565c8", null ],
+    [ "peer_id_t", "namespacecbdc_1_1network.html#a5d5f1de3e69090d47386a635dd256541", null ],
+    [ "port_number_t", "namespacecbdc_1_1network.html#af2eb237b1ae01667b26c190f82116cde", null ]
 ];

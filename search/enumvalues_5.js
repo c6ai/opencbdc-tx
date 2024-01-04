@@ -1,9 +1,9 @@
 var searchData=
 [
   ['failed_0',['failed',['../classcbdc_1_1coordinator_1_1distributed__tx.html#a71d5d6ecc78a28643c788acad88d506fa26934eb377001f66e37289a5c93fe284',1,'cbdc::coordinator::distributed_tx']]],
-  ['fatal_1',['fatal',['../namespacecbdc_1_1raft.html#a90ce1bef3a0a2ff31a408bd8178818d8adf6402fd9ecc60f5a2159fdf45711cd4',1,'cbdc::raft::fatal'],['../namespacecbdc_1_1logging.html#a71a306e5ac8234a66ce25bb5aed18254adf6402fd9ecc60f5a2159fdf45711cd4',1,'cbdc::logging::fatal']]],
+  ['fatal_1',['fatal',['../namespacecbdc_1_1logging.html#a71a306e5ac8234a66ce25bb5aed18254adf6402fd9ecc60f5a2159fdf45711cd4',1,'cbdc::logging::fatal'],['../namespacecbdc_1_1raft.html#a90ce1bef3a0a2ff31a408bd8178818d8adf6402fd9ecc60f5a2159fdf45711cd4',1,'cbdc::raft::fatal']]],
   ['finish_5fcomplete_2',['finish_complete',['../classcbdc_1_1parsec_1_1agent_1_1impl.html#a218e5c521f5f3f5ddf916e508d5e947daa47b5b47c2394baa395d0c1cf068ded7',1,'cbdc::parsec::agent::impl']]],
-  ['finish_5ferror_3',['finish_error',['../classcbdc_1_1parsec_1_1broker_1_1interface.html#aa376a0f5760fd2cba521620a7af84901a78f6c648aeaae9472c4f07d9149a3196',1,'cbdc::parsec::broker::interface::finish_error'],['../classcbdc_1_1parsec_1_1agent_1_1interface.html#a9e1359b2f2b4a1d1e287e03ba47bfb02a78f6c648aeaae9472c4f07d9149a3196',1,'cbdc::parsec::agent::interface::finish_error']]],
+  ['finish_5ferror_3',['finish_error',['../classcbdc_1_1parsec_1_1agent_1_1interface.html#a9e1359b2f2b4a1d1e287e03ba47bfb02a78f6c648aeaae9472c4f07d9149a3196',1,'cbdc::parsec::agent::interface::finish_error'],['../classcbdc_1_1parsec_1_1broker_1_1interface.html#aa376a0f5760fd2cba521620a7af84901a78f6c648aeaae9472c4f07d9149a3196',1,'cbdc::parsec::broker::interface::finish_error']]],
   ['finish_5ffailed_4',['finish_failed',['../classcbdc_1_1parsec_1_1agent_1_1impl.html#a218e5c521f5f3f5ddf916e508d5e947da8e244b88d363946ac23c1256a501eadc',1,'cbdc::parsec::agent::impl']]],
   ['finish_5fsent_5',['finish_sent',['../classcbdc_1_1parsec_1_1agent_1_1impl.html#a218e5c521f5f3f5ddf916e508d5e947dac2bec61f5c064e1e17f64bee1b436cad',1,'cbdc::parsec::agent::impl']]],
   ['function_5fexception_6',['function_exception',['../classcbdc_1_1parsec_1_1agent_1_1impl.html#a218e5c521f5f3f5ddf916e508d5e947daa2d05db3802fe73f2a4ef24d3ae177ee',1,'cbdc::parsec::agent::impl']]],

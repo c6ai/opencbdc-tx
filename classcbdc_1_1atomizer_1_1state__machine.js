@@ -2,7 +2,7 @@ var classcbdc_1_1atomizer_1_1state__machine =
 [
     [ "snapshot", "structcbdc_1_1atomizer_1_1state__machine_1_1snapshot.html", "structcbdc_1_1atomizer_1_1state__machine_1_1snapshot" ],
     [ "blockstore_t", "classcbdc_1_1atomizer_1_1state__machine.html#a4a4167a855c22a222c7014a7b10e488e", null ],
-    [ "request", "classcbdc_1_1atomizer_1_1state__machine.html#a3c7f09bc91e1eebed003b9de02870898", null ],
+    [ "request", "classcbdc_1_1atomizer_1_1state__machine.html#a8eb7b21ec017daefa8b8b1d505c92fe6", null ],
     [ "response", "classcbdc_1_1atomizer_1_1state__machine.html#a270a35df286e71a3220f61d382aab0a4", null ],
     [ "state_machine", "classcbdc_1_1atomizer_1_1state__machine.html#a62ff66cec2f778bf728117714ccefc15", null ],
     [ "apply_snapshot", "classcbdc_1_1atomizer_1_1state__machine.html#abc07963cc52953e94b6108a1f00e67c6", null ],

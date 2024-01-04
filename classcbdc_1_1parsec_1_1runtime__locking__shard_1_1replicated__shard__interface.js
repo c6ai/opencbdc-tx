@@ -5,7 +5,7 @@ var classcbdc_1_1parsec_1_1runtime__locking__shard_1_1replicated__shard__interfa
     [ "get_tickets_callback_type", "classcbdc_1_1parsec_1_1runtime__locking__shard_1_1replicated__shard__interface.html#a01ac3139f7349c738b59db1db2ad3921", null ],
     [ "get_tickets_return_type", "classcbdc_1_1parsec_1_1runtime__locking__shard_1_1replicated__shard__interface.html#a578c354bdcd95be15ae0bab844d29de0", null ],
     [ "return_type", "classcbdc_1_1parsec_1_1runtime__locking__shard_1_1replicated__shard__interface.html#acabd4b1314053a112b93f04b7a53d4ff", null ],
-    [ "state_type", "classcbdc_1_1parsec_1_1runtime__locking__shard_1_1replicated__shard__interface.html#a038272797233c720de5849fac6d3d50b", null ],
+    [ "state_type", "classcbdc_1_1parsec_1_1runtime__locking__shard_1_1replicated__shard__interface.html#aa2b571a9f9b82648b2bb01eda43523eb", null ],
     [ "tickets_type", "classcbdc_1_1parsec_1_1runtime__locking__shard_1_1replicated__shard__interface.html#a4e6f72311f8b80c1c659e32930a7d018", null ],
     [ "error_code", "classcbdc_1_1parsec_1_1runtime__locking__shard_1_1replicated__shard__interface.html#a1d5410110fb0d48e1dc0f9340ea7569f", [
       [ "unknown_ticket", "classcbdc_1_1parsec_1_1runtime__locking__shard_1_1replicated__shard__interface.html#a1d5410110fb0d48e1dc0f9340ea7569fafaa441dd61144c55daa9d8af1a233db4", null ],
