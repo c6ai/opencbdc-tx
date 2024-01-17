@@ -1,5 +1,8 @@
 var NAVTREEINDEX14 =
 {
+"parsec_2agent_2client_8cpp_source.html":[2,0,0,0,0,2],
+"parsec_2agent_2client_8hpp.html":[2,0,0,0,0,3],
+"parsec_2agent_2client_8hpp_source.html":[2,0,0,0,0,3],
 "parsec_2agent_2format_8cpp.html":[2,0,0,0,0,4],
 "parsec_2agent_2format_8cpp.html#a636db462d9e00b0d2422c2e34a628bd5":[2,0,0,0,0,4,1],
 "parsec_2agent_2format_8cpp.html#aef333b7736bfced57fb539038c2e0fc0":[2,0,0,0,0,4,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX14 =
 "parsec_2runtime__locking__shard_2server_8cpp_source.html":[2,0,0,0,3,16],
 "parsec_2runtime__locking__shard_2server_8hpp.html":[2,0,0,0,3,17],
 "parsec_2runtime__locking__shard_2server_8hpp_source.html":[2,0,0,0,3,17],
-"parsec_2runtime__locking__shard_2state__machine_8cpp.html":[2,0,0,0,3,18],
-"parsec_2runtime__locking__shard_2state__machine_8cpp_source.html":[2,0,0,0,3,18],
-"parsec_2runtime__locking__shard_2state__machine_8hpp.html":[2,0,0,0,3,19],
-"parsec_2runtime__locking__shard_2state__machine_8hpp_source.html":[2,0,0,0,3,19]
+"parsec_2runtime__locking__shard_2state__machine_8cpp.html":[2,0,0,0,3,18]
 };

@@ -14,6 +14,7 @@ var namespacecbdc_1_1parsec =
       [ "lua", "namespacecbdc_1_1parsec.html#a2f17434012c24ae975292c06112dfcbfaf8dbbbdb3b80b4f170a8272978f579eb", null ],
       [ "evm", "namespacecbdc_1_1parsec.html#a2f17434012c24ae975292c06112dfcbfaa892c55cd0278b6a962a708044da8625", null ]
     ] ],
+    [ "get_row", "namespacecbdc_1_1parsec.html#adcfb4fd9d82ec4acf3d48015078bc8cf", null ],
     [ "parse_args", "namespacecbdc_1_1parsec.html#aad919257641fd15e45a0a23dbbe4755c", null ],
     [ "put_row", "namespacecbdc_1_1parsec.html#a91e162e86a87fca1033c6ed96439a517", null ],
     [ "read_cluster_endpoints", "namespacecbdc_1_1parsec.html#affe8569c503ec08471170fce2f64d80c", null ],

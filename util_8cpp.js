@@ -1,5 +1,6 @@
 var util_8cpp =
 [
+    [ "get_row", "util_8cpp.html#adcfb4fd9d82ec4acf3d48015078bc8cf", null ],
     [ "parse_args", "util_8cpp.html#aad919257641fd15e45a0a23dbbe4755c", null ],
     [ "put_row", "util_8cpp.html#a91e162e86a87fca1033c6ed96439a517", null ],
     [ "read_cluster_endpoints", "util_8cpp.html#affe8569c503ec08471170fce2f64d80c", null ],

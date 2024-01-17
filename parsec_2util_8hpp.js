@@ -9,6 +9,7 @@ var parsec_2util_8hpp =
       [ "lua", "parsec_2util_8hpp.html#a2f17434012c24ae975292c06112dfcbfaf8dbbbdb3b80b4f170a8272978f579eb", null ],
       [ "evm", "parsec_2util_8hpp.html#a2f17434012c24ae975292c06112dfcbfaa892c55cd0278b6a962a708044da8625", null ]
     ] ],
+    [ "get_row", "parsec_2util_8hpp.html#adcfb4fd9d82ec4acf3d48015078bc8cf", null ],
     [ "put_row", "parsec_2util_8hpp.html#a91e162e86a87fca1033c6ed96439a517", null ],
     [ "read_config", "parsec_2util_8hpp.html#abfc1bb3d954de4e9cec062e7f22357c3", null ]
 ];

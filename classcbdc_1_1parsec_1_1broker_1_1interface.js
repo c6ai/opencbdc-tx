@@ -29,7 +29,8 @@ var classcbdc_1_1parsec_1_1broker_1_1interface =
       [ "rollback_error", "classcbdc_1_1parsec_1_1broker_1_1interface.html#aa376a0f5760fd2cba521620a7af84901a191558407cb376be65cb1a3f6d5b4cb2", null ],
       [ "prepare_error", "classcbdc_1_1parsec_1_1broker_1_1interface.html#aa376a0f5760fd2cba521620a7af84901a560d68a2e4c23a6ecee148d7615a1a10", null ],
       [ "finish_error", "classcbdc_1_1parsec_1_1broker_1_1interface.html#aa376a0f5760fd2cba521620a7af84901a78f6c648aeaae9472c4f07d9149a3196", null ],
-      [ "get_tickets_error", "classcbdc_1_1parsec_1_1broker_1_1interface.html#aa376a0f5760fd2cba521620a7af84901a47727f86ca4cd299085d133ebfe83fa5", null ]
+      [ "get_tickets_error", "classcbdc_1_1parsec_1_1broker_1_1interface.html#aa376a0f5760fd2cba521620a7af84901a47727f86ca4cd299085d133ebfe83fa5", null ],
+      [ "commit_hazard", "classcbdc_1_1parsec_1_1broker_1_1interface.html#aa376a0f5760fd2cba521620a7af84901a9f2df66369b873e0dcb5355cb09f9b80", null ]
     ] ],
     [ "~interface", "classcbdc_1_1parsec_1_1broker_1_1interface.html#a75ff0e8d551a07d203e938036f53c537", null ],
     [ "interface", "classcbdc_1_1parsec_1_1broker_1_1interface.html#a2088e3f034bc94019b7794596d163875", null ],

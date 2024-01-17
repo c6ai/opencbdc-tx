@@ -148,6 +148,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a91e162e86a87fca1033c6ed96439a517" id="r_a91e162e86a87fca1033c6ed96439a517"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91e162e86a87fca1033c6ed96439a517">put_row</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> std::shared_ptr&lt; <a class="el" href="classcbdc_1_1parsec_1_1broker_1_1interface.html">broker::interface</a> &gt; &amp;broker, <a class="el" href="namespacecbdc_1_1parsec_1_1broker.html#a63524410a095b015191a2d57a93a9bab">broker::key_type</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">key</a>, <a class="el" href="namespacecbdc_1_1parsec_1_1broker.html#a1a58afec24ea8a47bb720c8e37dc457e">broker::value_type</a> value, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> std::function&lt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>(<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a>)&gt; &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">result_callback</a>) -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a></td></tr>
 <tr class="memdesc:a91e162e86a87fca1033c6ed96439a517"><td class="mdescLeft">&#160;</td><td class="mdescRight">Asynchronously inserts the given row into the cluster.  <br /></td></tr>
 <tr class="separator:a91e162e86a87fca1033c6ed96439a517"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcfb4fd9d82ec4acf3d48015078bc8cf" id="r_adcfb4fd9d82ec4acf3d48015078bc8cf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adcfb4fd9d82ec4acf3d48015078bc8cf">get_row</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> std::shared_ptr&lt; <a class="el" href="classcbdc_1_1parsec_1_1broker_1_1interface.html">broker::interface</a> &gt; &amp;broker, <a class="el" href="namespacecbdc_1_1parsec_1_1broker.html#a63524410a095b015191a2d57a93a9bab">broker::key_type</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">key</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> std::function&lt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>( <a class="el" href="classcbdc_1_1parsec_1_1broker_1_1interface.html#a7ad81d8ee6b0c0df7f8d2070b7e0d6f5">cbdc::parsec::broker::interface::try_lock_return_type</a>)&gt; &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">result_callback</a>) -&gt; <a class="el" href="classcbdc_1_1parsec_1_1broker_1_1interface.html#a7ad81d8ee6b0c0df7f8d2070b7e0d6f5">cbdc::parsec::broker::interface::try_lock_return_type</a></td></tr>
+<tr class="memdesc:adcfb4fd9d82ec4acf3d48015078bc8cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Asynchronously get the value stored at key from the cluster.  <br /></td></tr>
+<tr class="separator:adcfb4fd9d82ec4acf3d48015078bc8cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <h2 class="groupheader">Enumeration Type Documentation</h2>
 <a id="aa6e5f076020399a54c18c49b8d2e89b3" name="aa6e5f076020399a54c18c49b8d2e89b3"></a>
@@ -215,6 +218,47 @@ Functions</h2></td></tr>
 </div>
 </div>
 <h2 class="groupheader">Function Documentation</h2>
+<a id="adcfb4fd9d82ec4acf3d48015078bc8cf" name="adcfb4fd9d82ec4acf3d48015078bc8cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adcfb4fd9d82ec4acf3d48015078bc8cf">&#9670;&#160;</a></span>get_row()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::get_row </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> std::shared_ptr&lt; <a class="el" href="classcbdc_1_1parsec_1_1broker_1_1interface.html">broker::interface</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>broker</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacecbdc_1_1parsec_1_1broker.html#a63524410a095b015191a2d57a93a9bab">broker::key_type</a></td>          <td class="paramname"><span class="paramname"><em>key</em>, </span></td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> std::function&lt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>(<a class="el" href="classcbdc_1_1parsec_1_1broker_1_1interface.html#a7ad81d8ee6b0c0df7f8d2070b7e0d6f5">cbdc::parsec::broker::interface::try_lock_return_type</a>)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>result_callback</em></span>&#160;) -&gt;  <a class="el" href="classcbdc_1_1parsec_1_1broker_1_1interface.html#a7ad81d8ee6b0c0df7f8d2070b7e0d6f5">cbdc::parsec::broker::interface::try_lock_return_type</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Asynchronously get the value stored at key from the cluster. </p>
+<p>Intended for testing and administrative purposes. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">broker</td><td>broker to use for reading the row. </td></tr>
+    <tr><td class="paramname">key</td><td>key at which to read. </td></tr>
+    <tr><td class="paramname">result_callback</td><td>function to call on fetch success or failure. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>value stored at key </dd></dl>
+
+<p class="definition">Definition at line <a class="el" href="util_8cpp_source.html#l00250">250</a> of file <a class="el" href="util_8cpp_source.html">util.cpp</a>.</p>
+
+<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="namespacecbdc_1_1parsec_1_1runtime__locking__shard.html#af6d0adbce827f930d52e6c4d9e18851aaecae13117d6f0584c25a9da6c8f8415e">cbdc::parsec::runtime_locking_shard::read</a>.</p>
+
+</div>
+</div>
 <a id="aad919257641fd15e45a0a23dbbe4755c" name="aad919257641fd15e45a0a23dbbe4755c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aad919257641fd15e45a0a23dbbe4755c">&#9670;&#160;</a></span>parse_args()</h2>
 
@@ -234,11 +278,11 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="util_8cpp_source.html#l00027">27</a> of file <a class="el" href="util_8cpp_source.html">util.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="util_8cpp_source.html#l00028">28</a> of file <a class="el" href="util_8cpp_source.html">util.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, <a class="el" href="config_8cpp_source.html#l00751">cbdc::config::get_args()</a>, and <a class="el" href="util_8cpp_source.html#l00011">split()</a>.</p>
+<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, <a class="el" href="config_8cpp_source.html#l00751">cbdc::config::get_args()</a>, and <a class="el" href="util_8cpp_source.html#l00012">split()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="util_8cpp_source.html#l00099">read_config()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="util_8cpp_source.html#l00100">read_config()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -295,7 +339,7 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true if request was initiated successfully. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="util_8cpp_source.html#l00194">194</a> of file <a class="el" href="util_8cpp_source.html">util.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="util_8cpp_source.html#l00195">195</a> of file <a class="el" href="util_8cpp_source.html">util.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="namespacecbdc_1_1parsec_1_1runtime__locking__shard.html#af6d0adbce827f930d52e6c4d9e18851aaefb2a684e4afb7d55e6147fbe5a332ee">cbdc::parsec::runtime_locking_shard::write</a>.</p>
 
@@ -322,11 +366,11 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="util_8cpp_source.html#l00074">74</a> of file <a class="el" href="util_8cpp_source.html">util.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="util_8cpp_source.html#l00075">75</a> of file <a class="el" href="util_8cpp_source.html">util.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="util_8cpp_source.html#l00049">read_endpoints()</a>.</p>
+<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="util_8cpp_source.html#l00050">read_endpoints()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="util_8cpp_source.html#l00099">read_config()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="util_8cpp_source.html#l00100">read_config()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -371,9 +415,9 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>configuration parametrs or std::nullopt if there was an error while parsing the arguments. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="util_8cpp_source.html#l00099">99</a> of file <a class="el" href="util_8cpp_source.html">util.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="util_8cpp_source.html#l00100">100</a> of file <a class="el" href="util_8cpp_source.html">util.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, <a class="el" href="#aa6e5f076020399a54c18c49b8d2e89b3a07c9d5bce4f49f513323bbc08179467e">erc20</a>, <a class="el" href="#a2f17434012c24ae975292c06112dfcbfaa892c55cd0278b6a962a708044da8625">evm</a>, <a class="el" href="#a2f17434012c24ae975292c06112dfcbfaf8dbbbdb3b80b4f170a8272978f579eb">lua</a>, <a class="el" href="parsec_2util_8hpp_source.html#l00035">cbdc::parsec::config::m_component_id</a>, <a class="el" href="util_8cpp_source.html#l00027">parse_args()</a>, <a class="el" href="logging_8cpp_source.html#l00070">cbdc::logging::parse_loglevel()</a>, <a class="el" href="util_8cpp_source.html#l00074">read_cluster_endpoints()</a>, <a class="el" href="util_8cpp_source.html#l00049">read_endpoints()</a>, <a class="el" href="namespacecbdc_1_1logging.html#a71a306e5ac8234a66ce25bb5aed18254a04a75036e9d520bb983c5ed03b8d0182">cbdc::logging::trace</a>, and <a class="el" href="#aa6e5f076020399a54c18c49b8d2e89b3a84a0f3455dcca894ace136be62efa292">transfer</a>.</p>
+<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, <a class="el" href="#aa6e5f076020399a54c18c49b8d2e89b3a07c9d5bce4f49f513323bbc08179467e">erc20</a>, <a class="el" href="#a2f17434012c24ae975292c06112dfcbfaa892c55cd0278b6a962a708044da8625">evm</a>, <a class="el" href="#a2f17434012c24ae975292c06112dfcbfaf8dbbbdb3b80b4f170a8272978f579eb">lua</a>, <a class="el" href="parsec_2util_8hpp_source.html#l00035">cbdc::parsec::config::m_component_id</a>, <a class="el" href="util_8cpp_source.html#l00028">parse_args()</a>, <a class="el" href="logging_8cpp_source.html#l00070">cbdc::logging::parse_loglevel()</a>, <a class="el" href="util_8cpp_source.html#l00075">read_cluster_endpoints()</a>, <a class="el" href="util_8cpp_source.html#l00050">read_endpoints()</a>, <a class="el" href="namespacecbdc_1_1logging.html#a71a306e5ac8234a66ce25bb5aed18254a04a75036e9d520bb983c5ed03b8d0182">cbdc::logging::trace</a>, and <a class="el" href="#aa6e5f076020399a54c18c49b8d2e89b3a84a0f3455dcca894ace136be62efa292">transfer</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="agentd_8cpp_source.html#l00027">main()</a>.</p>
 <div class="dynheader">
@@ -421,11 +465,11 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="util_8cpp_source.html#l00049">49</a> of file <a class="el" href="util_8cpp_source.html">util.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="util_8cpp_source.html#l00050">50</a> of file <a class="el" href="util_8cpp_source.html">util.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="config_8cpp_source.html#l00013">cbdc::config::parse_ip_port()</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="util_8cpp_source.html#l00074">read_cluster_endpoints()</a>, and <a class="el" href="util_8cpp_source.html#l00099">read_config()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="util_8cpp_source.html#l00075">read_cluster_endpoints()</a>, and <a class="el" href="util_8cpp_source.html#l00100">read_config()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -458,11 +502,11 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="util_8cpp_source.html#l00011">11</a> of file <a class="el" href="util_8cpp_source.html">util.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="util_8cpp_source.html#l00012">12</a> of file <a class="el" href="util_8cpp_source.html">util.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="util_8cpp_source.html#l00027">parse_args()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="util_8cpp_source.html#l00028">parse_args()</a>.</p>
 
 </div>
 </div>

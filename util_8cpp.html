@@ -98,17 +98,20 @@ $(function(){initNavTree('util_8cpp.html',''); initResizable(); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="parsec_2util_8hpp_source.html">util.hpp</a>&quot;</code><br />
+<code>#include &lt;future&gt;</code><br />
 <code>#include &lt;unordered_map&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for util.cpp:</div>
 <div class="dyncontent">
 <div class="center"><img src="util_8cpp__incl.png" border="0" usemap="#autil_8cpp" alt=""/></div>
 <map name="autil_8cpp" id="autil_8cpp">
-<area shape="rect" title=" " alt="" coords="1332,5,1394,31"/>
+<area shape="rect" title=" " alt="" coords="1459,5,1521,31"/>
 <area shape="rect" href="parsec_2util_8hpp.html" title=" " alt="" coords="1275,79,1337,105"/>
-<area shape="poly" title=" " alt="" coords="1356,33,1327,68,1323,65,1351,30"/>
+<area shape="poly" title=" " alt="" coords="1459,34,1352,75,1350,71,1457,29"/>
 <area shape="rect" title=" " alt="" coords="1435,323,1545,348"/>
-<area shape="poly" title=" " alt="" coords="1376,30,1416,80,1439,115,1457,152,1471,193,1481,235,1491,306,1485,307,1476,236,1466,194,1453,154,1434,117,1412,83,1372,33"/>
+<area shape="poly" title=" " alt="" coords="1492,31,1492,307,1487,307,1487,31"/>
+<area shape="rect" title=" " alt="" coords="1527,79,1581,105"/>
+<area shape="poly" title=" " alt="" coords="1502,29,1535,66,1531,69,1498,33"/>
 <area shape="rect" href="parsec_2broker_2interface_8hpp.html" title=" " alt="" coords="1307,153,1443,178"/>
 <area shape="poly" title=" " alt="" coords="1319,103,1355,140,1351,143,1315,107"/>
 <area shape="rect" href="config_8hpp.html" title="Tools for reading options from a configuration file and building application&#45;specific parameter sets ..." alt="" coords="682,234,836,260"/>
@@ -218,6 +221,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a91e162e86a87fca1033c6ed96439a517" id="r_a91e162e86a87fca1033c6ed96439a517"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacecbdc_1_1parsec.html#a91e162e86a87fca1033c6ed96439a517">cbdc::parsec::put_row</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> std::shared_ptr&lt; <a class="el" href="classcbdc_1_1parsec_1_1broker_1_1interface.html">broker::interface</a> &gt; &amp;broker, <a class="el" href="namespacecbdc_1_1parsec_1_1broker.html#a63524410a095b015191a2d57a93a9bab">broker::key_type</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">key</a>, <a class="el" href="namespacecbdc_1_1parsec_1_1broker.html#a1a58afec24ea8a47bb720c8e37dc457e">broker::value_type</a> value, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> std::function&lt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>(<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a>)&gt; &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">result_callback</a>) -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a></td></tr>
 <tr class="memdesc:a91e162e86a87fca1033c6ed96439a517"><td class="mdescLeft">&#160;</td><td class="mdescRight">Asynchronously inserts the given row into the cluster.  <br /></td></tr>
 <tr class="separator:a91e162e86a87fca1033c6ed96439a517"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:adcfb4fd9d82ec4acf3d48015078bc8cf" id="r_adcfb4fd9d82ec4acf3d48015078bc8cf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacecbdc_1_1parsec.html#adcfb4fd9d82ec4acf3d48015078bc8cf">cbdc::parsec::get_row</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> std::shared_ptr&lt; <a class="el" href="classcbdc_1_1parsec_1_1broker_1_1interface.html">broker::interface</a> &gt; &amp;broker, <a class="el" href="namespacecbdc_1_1parsec_1_1broker.html#a63524410a095b015191a2d57a93a9bab">broker::key_type</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">key</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> std::function&lt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>( <a class="el" href="classcbdc_1_1parsec_1_1broker_1_1interface.html#a7ad81d8ee6b0c0df7f8d2070b7e0d6f5">cbdc::parsec::broker::interface::try_lock_return_type</a>)&gt; &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">result_callback</a>) -&gt; <a class="el" href="classcbdc_1_1parsec_1_1broker_1_1interface.html#a7ad81d8ee6b0c0df7f8d2070b7e0d6f5">cbdc::parsec::broker::interface::try_lock_return_type</a></td></tr>
+<tr class="memdesc:adcfb4fd9d82ec4acf3d48015078bc8cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Asynchronously get the value stored at key from the cluster.  <br /></td></tr>
+<tr class="separator:adcfb4fd9d82ec4acf3d48015078bc8cf"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
