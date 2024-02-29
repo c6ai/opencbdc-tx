@@ -142,7 +142,7 @@ Data Fields</h2></td></tr>
 <p>The minimum amount of data necessary for the transaction processor to update the UHS with the changes from a <a class="el" href="structcbdc_1_1transaction_1_1full__tx.html">full_tx</a>.</p>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="namespacecbdc.html#aab5ccab1e69bbf0705118c2cc8a7a2f2">cbdc::operator&lt;&lt;(serializer&amp;, const transaction::compact_tx&amp;)</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="transaction_8hpp_source.html#l00117">117</a> of file <a class="el" href="transaction_8hpp_source.html">transaction.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="transaction_8hpp_source.html#l00119">119</a> of file <a class="el" href="transaction_8hpp_source.html">transaction.hpp</a>.</p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ae2215f2d247b15d36e0126220b71f560" name="ae2215f2d247b15d36e0126220b71f560"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae2215f2d247b15d36e0126220b71f560">&#9670;&#160;</a></span>compact_tx() <span class="overload">[1/2]</span></h2>
@@ -192,9 +192,9 @@ Data Fields</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="transaction_8cpp_source.html#l00122">122</a> of file <a class="el" href="transaction_8cpp_source.html">transaction.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="transaction_8cpp_source.html#l00126">126</a> of file <a class="el" href="transaction_8cpp_source.html">transaction.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, <a class="el" href="transaction_8hpp_source.html#l00119">m_id</a>, <a class="el" href="transaction_8hpp_source.html#l00094">cbdc::transaction::full_tx::m_inputs</a>, <a class="el" href="transaction_8hpp_source.html#l00122">m_inputs</a>, <a class="el" href="transaction_8hpp_source.html#l00097">cbdc::transaction::full_tx::m_outputs</a>, <a class="el" href="transaction_8hpp_source.html#l00125">m_uhs_outputs</a>, <a class="el" href="transaction_8cpp_source.html#l00068">cbdc::transaction::tx_id()</a>, and <a class="el" href="transaction_8cpp_source.html#l00101">cbdc::transaction::uhs_id_from_output()</a>.</p>
+<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, <a class="el" href="transaction_8hpp_source.html#l00121">m_id</a>, <a class="el" href="transaction_8hpp_source.html#l00096">cbdc::transaction::full_tx::m_inputs</a>, <a class="el" href="transaction_8hpp_source.html#l00124">m_inputs</a>, <a class="el" href="transaction_8hpp_source.html#l00099">cbdc::transaction::full_tx::m_outputs</a>, <a class="el" href="transaction_8hpp_source.html#l00127">m_uhs_outputs</a>, <a class="el" href="transaction_8cpp_source.html#l00072">cbdc::transaction::tx_id()</a>, and <a class="el" href="transaction_8cpp_source.html#l00105">cbdc::transaction::uhs_id_from_output()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -234,7 +234,7 @@ Here is the call graph for this function:</div>
 <p>Return the hash of the compact transaction, without the sentinel attestations included. </p>
 <p>Used as the message which is signed in sentinel attestations. </p><dl class="section return"><dt>Returns</dt><dd></dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="transaction_8cpp_source.html#l00154">154</a> of file <a class="el" href="transaction_8cpp_source.html">transaction.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="transaction_8cpp_source.html#l00158">158</a> of file <a class="el" href="transaction_8cpp_source.html">transaction.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="util_2raft_2util_8hpp_source.html#l00020">cbdc::make_buffer()</a>.</p>
 <div class="dynheader">
@@ -278,7 +278,7 @@ Here is the call graph for this function:</div>
 <p>Equality of two compact transactions. </p>
 <p>Only compares the transaction IDs. </p>
 
-<p class="definition">Definition at line <a class="el" href="transaction_8cpp_source.html#l00118">118</a> of file <a class="el" href="transaction_8cpp_source.html">transaction.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="transaction_8cpp_source.html#l00122">122</a> of file <a class="el" href="transaction_8cpp_source.html">transaction.cpp</a>.</p>
 
 </div>
 </div>
@@ -311,7 +311,7 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>sentinel attestation containing the signature and associated public key. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="transaction_8cpp_source.html#l00133">133</a> of file <a class="el" href="transaction_8cpp_source.html">transaction.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="transaction_8cpp_source.html#l00137">137</a> of file <a class="el" href="transaction_8cpp_source.html">transaction.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="keys_8cpp_source.html#l00012">cbdc::pubkey_from_privkey()</a>.</p>
 <div class="dynheader">
@@ -356,7 +356,7 @@ Here is the call graph for this function:</div>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>true if the given attestation is valid for this compact transaction. </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="transaction_8cpp_source.html#l00166">166</a> of file <a class="el" href="transaction_8cpp_source.html">transaction.cpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="transaction_8cpp_source.html#l00170">170</a> of file <a class="el" href="transaction_8cpp_source.html">transaction.cpp</a>.</p>
 
 <p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>.</p>
 
@@ -377,7 +377,7 @@ Here is the call graph for this function:</div>
 
 <p>Signatures from sentinels attesting the compact TX is valid. </p>
 
-<p class="definition">Definition at line <a class="el" href="transaction_8hpp_source.html#l00129">129</a> of file <a class="el" href="transaction_8hpp_source.html">transaction.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="transaction_8hpp_source.html#l00131">131</a> of file <a class="el" href="transaction_8hpp_source.html">transaction.hpp</a>.</p>
 
 </div>
 </div>
@@ -395,9 +395,9 @@ Here is the call graph for this function:</div>
 
 <p>The hash of the full transaction returned by <a class="el" href="namespacecbdc_1_1transaction.html#a43a4b189920471ef5363e91bc908a892">tx_id</a>. </p>
 
-<p class="definition">Definition at line <a class="el" href="transaction_8hpp_source.html#l00119">119</a> of file <a class="el" href="transaction_8hpp_source.html">transaction.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="transaction_8hpp_source.html#l00121">121</a> of file <a class="el" href="transaction_8hpp_source.html">transaction.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="locking__shard_8cpp_source.html#l00135">cbdc::locking_shard::locking_shard::apply_outputs()</a>, and <a class="el" href="transaction_8cpp_source.html#l00122">compact_tx()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="locking__shard_8cpp_source.html#l00135">cbdc::locking_shard::locking_shard::apply_outputs()</a>, and <a class="el" href="transaction_8cpp_source.html#l00126">compact_tx()</a>.</p>
 
 </div>
 </div>
@@ -415,9 +415,9 @@ Here is the call graph for this function:</div>
 
 <p>The set of hashes of the transaction's inputs. </p>
 
-<p class="definition">Definition at line <a class="el" href="transaction_8hpp_source.html#l00122">122</a> of file <a class="el" href="transaction_8hpp_source.html">transaction.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="transaction_8hpp_source.html#l00124">124</a> of file <a class="el" href="transaction_8hpp_source.html">transaction.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="locking__shard_8cpp_source.html#l00135">cbdc::locking_shard::locking_shard::apply_outputs()</a>, and <a class="el" href="transaction_8cpp_source.html#l00122">compact_tx()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="locking__shard_8cpp_source.html#l00135">cbdc::locking_shard::locking_shard::apply_outputs()</a>, and <a class="el" href="transaction_8cpp_source.html#l00126">compact_tx()</a>.</p>
 
 </div>
 </div>
@@ -435,9 +435,9 @@ Here is the call graph for this function:</div>
 
 <p>The set of hashes of the new outputs created in the transaction. </p>
 
-<p class="definition">Definition at line <a class="el" href="transaction_8hpp_source.html#l00125">125</a> of file <a class="el" href="transaction_8hpp_source.html">transaction.hpp</a>.</p>
+<p class="definition">Definition at line <a class="el" href="transaction_8hpp_source.html#l00127">127</a> of file <a class="el" href="transaction_8hpp_source.html">transaction.hpp</a>.</p>
 
-<p class="reference">Referenced by <a class="el" href="locking__shard_8cpp_source.html#l00135">cbdc::locking_shard::locking_shard::apply_outputs()</a>, and <a class="el" href="transaction_8cpp_source.html#l00122">compact_tx()</a>.</p>
+<p class="reference">Referenced by <a class="el" href="locking__shard_8cpp_source.html#l00135">cbdc::locking_shard::locking_shard::apply_outputs()</a>, and <a class="el" href="transaction_8cpp_source.html#l00126">compact_tx()</a>.</p>
 
 </div>
 </div>

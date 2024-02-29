@@ -247,6 +247,9 @@ var hierarchy =
     [ "cbdc::watchtower::watchtower", "classcbdc_1_1watchtower_1_1watchtower.html", null ],
     [ "cbdc::transaction::validation::witness_error", "structcbdc_1_1transaction_1_1validation_1_1witness__error.html", null ],
     [ "cbdc::parsec::runtime_locking_shard::wounded_details", "structcbdc_1_1parsec_1_1runtime__locking__shard_1_1wounded__details.html", null ],
+    [ "leveldb::WriteOptions", null, [
+      [ "cbdc::archiver::leveldbWriteOptions", "structcbdc_1_1archiver_1_1leveldbWriteOptions.html", null ]
+    ] ],
     [ "cbdc::Ts", null, [
       [ "cbdc::overloaded< Ts >", "structcbdc_1_1overloaded.html", null ]
     ] ]

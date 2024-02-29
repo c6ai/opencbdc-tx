@@ -3,7 +3,8 @@ var annotated_dup =
     [ "cbdc", "namespacecbdc.html", [
       [ "archiver", "namespacecbdc_1_1archiver.html", [
         [ "client", "classcbdc_1_1archiver_1_1client.html", "classcbdc_1_1archiver_1_1client" ],
-        [ "controller", "classcbdc_1_1archiver_1_1controller.html", "classcbdc_1_1archiver_1_1controller" ]
+        [ "controller", "classcbdc_1_1archiver_1_1controller.html", "classcbdc_1_1archiver_1_1controller" ],
+        [ "leveldbWriteOptions", "structcbdc_1_1archiver_1_1leveldbWriteOptions.html", "structcbdc_1_1archiver_1_1leveldbWriteOptions" ]
       ] ],
       [ "atomizer", "namespacecbdc_1_1atomizer.html", [
         [ "aggregate_tx_notification", "structcbdc_1_1atomizer_1_1aggregate__tx__notification.html", "structcbdc_1_1atomizer_1_1aggregate__tx__notification" ],
