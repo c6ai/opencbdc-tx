@@ -149,22 +149,22 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6c17902d8ef886190b7d00552afe8ab3" id="r_a6c17902d8ef886190b7d00552afe8ab3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c17902d8ef886190b7d00552afe8ab3">state_machine</a> (std::shared_ptr&lt; <a class="el" href="classcbdc_1_1logging_1_1log.html">logging::log</a> &gt; logger)</td></tr>
 <tr class="memdesc:a6c17902d8ef886190b7d00552afe8ab3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
 <tr class="separator:a6c17902d8ef886190b7d00552afe8ab3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a22d427b07a90994d063259fa12686c9e" id="r_a22d427b07a90994d063259fa12686c9e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22d427b07a90994d063259fa12686c9e">commit</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint64_t</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">log_idx</a>, nuraft::buffer &amp;data) -&gt; nuraft::ptr&lt; nuraft::buffer &gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a></td></tr>
+<tr class="memitem:a22d427b07a90994d063259fa12686c9e" id="r_a22d427b07a90994d063259fa12686c9e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22d427b07a90994d063259fa12686c9e">commit</a> (<a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">uint64_t</a> <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">log_idx</a>, nuraft::buffer &amp;data) -&gt; nuraft::ptr&lt; nuraft::buffer &gt; <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">override</a></td></tr>
 <tr class="memdesc:a22d427b07a90994d063259fa12686c9e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Commits a state machine command.  <br /></td></tr>
 <tr class="separator:a22d427b07a90994d063259fa12686c9e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a22d04bcc11d2e8ab0ae9028f2be0c667" id="r_a22d04bcc11d2e8ab0ae9028f2be0c667"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22d04bcc11d2e8ab0ae9028f2be0c667">commit_config</a> (nuraft::ulong <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">log_idx</a>, nuraft::ptr&lt; nuraft::cluster_config &gt; &amp;) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a></td></tr>
+<tr class="memitem:a22d04bcc11d2e8ab0ae9028f2be0c667" id="r_a22d04bcc11d2e8ab0ae9028f2be0c667"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22d04bcc11d2e8ab0ae9028f2be0c667">commit_config</a> (nuraft::ulong <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">log_idx</a>, nuraft::ptr&lt; nuraft::cluster_config &gt; &amp;) <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">override</a></td></tr>
 <tr class="memdesc:a22d04bcc11d2e8ab0ae9028f2be0c667"><td class="mdescLeft">&#160;</td><td class="mdescRight">Handler for the raft cluster configuration changes.  <br /></td></tr>
 <tr class="separator:a22d04bcc11d2e8ab0ae9028f2be0c667"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a19afb5032261d872d863d4e453af68b5" id="r_a19afb5032261d872d863d4e453af68b5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a19afb5032261d872d863d4e453af68b5">apply_snapshot</a> (nuraft::snapshot &amp;) -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a></td></tr>
+<tr class="memitem:a19afb5032261d872d863d4e453af68b5" id="r_a19afb5032261d872d863d4e453af68b5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a19afb5032261d872d863d4e453af68b5">apply_snapshot</a> (nuraft::snapshot &amp;) -&gt; <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">bool</a> <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">override</a></td></tr>
 <tr class="memdesc:a19afb5032261d872d863d4e453af68b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Not implemented for coordinators.  <br /></td></tr>
 <tr class="separator:a19afb5032261d872d863d4e453af68b5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7e020b0c4a5155f4c59b8b4390b00e05" id="r_a7e020b0c4a5155f4c59b8b4390b00e05"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7e020b0c4a5155f4c59b8b4390b00e05">last_snapshot</a> () -&gt; nuraft::ptr&lt; nuraft::snapshot &gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a></td></tr>
+<tr class="memitem:a7e020b0c4a5155f4c59b8b4390b00e05" id="r_a7e020b0c4a5155f4c59b8b4390b00e05"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7e020b0c4a5155f4c59b8b4390b00e05">last_snapshot</a> () -&gt; nuraft::ptr&lt; nuraft::snapshot &gt; <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">override</a></td></tr>
 <tr class="memdesc:a7e020b0c4a5155f4c59b8b4390b00e05"><td class="mdescLeft">&#160;</td><td class="mdescRight">Not implemented for coordinators.  <br /></td></tr>
 <tr class="separator:a7e020b0c4a5155f4c59b8b4390b00e05"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8ae8e47cc54f5d9b8a8b84726216d30c" id="r_a8ae8e47cc54f5d9b8a8b84726216d30c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8ae8e47cc54f5d9b8a8b84726216d30c">last_commit_index</a> () -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint64_t</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a></td></tr>
+<tr class="memitem:a8ae8e47cc54f5d9b8a8b84726216d30c" id="r_a8ae8e47cc54f5d9b8a8b84726216d30c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8ae8e47cc54f5d9b8a8b84726216d30c">last_commit_index</a> () -&gt; <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">uint64_t</a> <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">override</a></td></tr>
 <tr class="memdesc:a8ae8e47cc54f5d9b8a8b84726216d30c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the index of the last-committed command.  <br /></td></tr>
 <tr class="separator:a8ae8e47cc54f5d9b8a8b84726216d30c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a90b3e266c42a74492b77fdeb90be6966" id="r_a90b3e266c42a74492b77fdeb90be6966"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a90b3e266c42a74492b77fdeb90be6966">create_snapshot</a> (nuraft::snapshot &amp;, nuraft::async_result&lt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a> &gt;::handler_type &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">when_done</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a></td></tr>
+<tr class="memitem:a90b3e266c42a74492b77fdeb90be6966" id="r_a90b3e266c42a74492b77fdeb90be6966"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a90b3e266c42a74492b77fdeb90be6966">create_snapshot</a> (nuraft::snapshot &amp;, nuraft::async_result&lt; <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">bool</a> &gt;::handler_type &amp;<a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">when_done</a>) <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">override</a></td></tr>
 <tr class="memdesc:a90b3e266c42a74492b77fdeb90be6966"><td class="mdescLeft">&#160;</td><td class="mdescRight">Not implemented for coordinators.  <br /></td></tr>
 <tr class="separator:a90b3e266c42a74492b77fdeb90be6966"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -184,7 +184,7 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">enum</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">class</a> <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60">cbdc::coordinator::state_machine::command</a> : <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint8_t</a></td>
+          <td class="memname"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">enum</a> <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">class</a> <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60">cbdc::coordinator::state_machine::command</a> : <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">uint8_t</a></td>
         </tr>
       </table>
   </td>
@@ -260,10 +260,10 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::coordinator::state_machine::apply_snapshot </td>
+          <td class="memname"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">auto</a> cbdc::coordinator::state_machine::apply_snapshot </td>
           <td>(</td>
           <td class="paramtype">nuraft::snapshot &amp;</td>          <td class="paramname"><span class="paramname"></span></td><td>)</td>
-          <td> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a></td>
+          <td> -&gt; <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">bool</a></td>
         </tr>
       </table>
   </td>
@@ -290,9 +290,9 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::coordinator::state_machine::commit </td>
+          <td class="memname"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">auto</a> cbdc::coordinator::state_machine::commit </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>log_idx</em>, </span></td>
+          <td class="paramtype"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">uint64_t</a></td>          <td class="paramname"><span class="paramname"><em>log_idx</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -319,7 +319,7 @@ Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="uhs_2twophase_2coordinator_2state__machine_8cpp_source.html#l00014">14</a> of file <a class="el" href="uhs_2twophase_2coordinator_2state__machine_8cpp_source.html">uhs/twophase/coordinator/state_machine.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, <a class="el" href="util_2serialization_2util_8hpp_source.html#l00021">cbdc::serialized_size()</a>, and <a class="el" href="util_2common_2hash_8cpp_source.html#l00015">cbdc::to_string()</a>.</p>
+<p class="reference">References <a class="el" href="util_2serialization_2util_8hpp_source.html#l00021">cbdc::serialized_size()</a>, and <a class="el" href="util_2common_2hash_8cpp_source.html#l00015">cbdc::to_string()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -345,7 +345,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a> cbdc::coordinator::state_machine::commit_config </td>
+          <td class="memname"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">void</a> cbdc::coordinator::state_machine::commit_config </td>
           <td>(</td>
           <td class="paramtype">nuraft::ulong</td>          <td class="paramname"><span class="paramname"><em>log_idx</em>, </span></td>
         </tr>
@@ -372,7 +372,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="uhs_2twophase_2coordinator_2state__machine_8cpp_source.html#l00094">94</a> of file <a class="el" href="uhs_2twophase_2coordinator_2state__machine_8cpp_source.html">uhs/twophase/coordinator/state_machine.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>.</p>
+<p class="reference">References <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">get</a>.</p>
 
 </div>
 </div>
@@ -386,14 +386,14 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a> cbdc::coordinator::state_machine::create_snapshot </td>
+          <td class="memname"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">void</a> cbdc::coordinator::state_machine::create_snapshot </td>
           <td>(</td>
           <td class="paramtype">nuraft::snapshot &amp;</td>          <td class="paramname"><span class="paramname">, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">nuraft::async_result&lt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a> &gt;::handler_type &amp;</td>          <td class="paramname"><span class="paramname"><em>when_done</em></span>&#160;)</td>
+          <td class="paramtype">nuraft::async_result&lt; <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">bool</a> &gt;::handler_type &amp;</td>          <td class="paramname"><span class="paramname"><em>when_done</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -407,7 +407,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="uhs_2twophase_2coordinator_2state__machine_8cpp_source.html#l00114">114</a> of file <a class="el" href="uhs_2twophase_2coordinator_2state__machine_8cpp_source.html">uhs/twophase/coordinator/state_machine.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>.</p>
+<p class="reference">References <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">get</a>.</p>
 
 </div>
 </div>
@@ -421,10 +421,10 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::coordinator::state_machine::last_commit_index </td>
+          <td class="memname"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">auto</a> cbdc::coordinator::state_machine::last_commit_index </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"></span></td><td>)</td>
-          <td> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint64_t</a></td>
+          <td> -&gt; <a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">uint64_t</a></td>
         </tr>
       </table>
   </td>
@@ -450,7 +450,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::coordinator::state_machine::last_snapshot </td>
+          <td class="memname"><a class="el" href="#a291b285c01e4c4479dfe738e2b3e2d60ab5eda0a74558a342cf659187f06f746f">auto</a> cbdc::coordinator::state_machine::last_snapshot </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"></span></td><td>)</td>
           <td> -&gt; nuraft::ptr&lt;nuraft::snapshot&gt;</td>

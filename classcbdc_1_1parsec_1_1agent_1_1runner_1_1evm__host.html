@@ -125,64 +125,64 @@ Collaboration diagram for cbdc::parsec::agent::runner::evm_host:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
-<tr class="memitem:afaca3504c0e01f709848eaa4ae09f176" id="r_afaca3504c0e01f709848eaa4ae09f176"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">using</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afaca3504c0e01f709848eaa4ae09f176">indexed_logs_type</a> = std::unordered_map&lt;evmc::address, std::vector&lt;<a class="el" href="structcbdc_1_1parsec_1_1agent_1_1runner_1_1evm__log.html">evm_log</a>&gt;&gt;</td></tr>
+<tr class="memitem:afaca3504c0e01f709848eaa4ae09f176" id="r_afaca3504c0e01f709848eaa4ae09f176"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afaca3504c0e01f709848eaa4ae09f176">indexed_logs_type</a> = std::unordered_map&lt;evmc::address, std::vector&lt;<a class="el" href="structcbdc_1_1parsec_1_1agent_1_1runner_1_1evm__log.html">evm_log</a>&gt;&gt;</td></tr>
 <tr class="separator:afaca3504c0e01f709848eaa4ae09f176"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a98969f467e06e6c90633d1a22e5a5298" id="r_a98969f467e06e6c90633d1a22e5a5298"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98969f467e06e6c90633d1a22e5a5298">evm_host</a> (std::shared_ptr&lt; <a class="el" href="classcbdc_1_1logging_1_1log.html">logging::log</a> &gt; log, <a class="el" href="classcbdc_1_1parsec_1_1agent_1_1runner_1_1interface.html#a921cfebcd7367e8310eb9fd9214f445b">interface::try_lock_callback_type</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">try_lock_callback</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">evmc_tx_context</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">tx_context</a>, <a class="el" href="structcbdc_1_1parsec_1_1agent_1_1runner_1_1evm__tx.html">evm_tx</a> tx, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">is_readonly_run</a>, <a class="el" href="classcbdc_1_1parsec_1_1agent_1_1runner_1_1interface.html#ad281d7a5c2939bdb4bad95fc40d441cd">interface::ticket_number_type</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">ticket_number</a>)</td></tr>
+<tr class="memitem:a98969f467e06e6c90633d1a22e5a5298" id="r_a98969f467e06e6c90633d1a22e5a5298"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98969f467e06e6c90633d1a22e5a5298">evm_host</a> (std::shared_ptr&lt; <a class="el" href="classcbdc_1_1logging_1_1log.html">logging::log</a> &gt; log, <a class="el" href="classcbdc_1_1parsec_1_1agent_1_1runner_1_1interface.html#a921cfebcd7367e8310eb9fd9214f445b">interface::try_lock_callback_type</a> try_lock_callback, evmc_tx_context tx_context, <a class="el" href="structcbdc_1_1parsec_1_1agent_1_1runner_1_1evm__tx.html">evm_tx</a> tx, bool is_readonly_run, <a class="el" href="classcbdc_1_1parsec_1_1agent_1_1runner_1_1interface.html#ad281d7a5c2939bdb4bad95fc40d441cd">interface::ticket_number_type</a> ticket_number)</td></tr>
 <tr class="memdesc:a98969f467e06e6c90633d1a22e5a5298"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a new host instance.  <br /></td></tr>
 <tr class="separator:a98969f467e06e6c90633d1a22e5a5298"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a7b3dfca9cd822b34a0b8220c506f69ef" id="r_a7b3dfca9cd822b34a0b8220c506f69ef"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b3dfca9cd822b34a0b8220c506f69ef">account_exists</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">addr</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a></td></tr>
+<tr class="memitem:a7b3dfca9cd822b34a0b8220c506f69ef" id="r_a7b3dfca9cd822b34a0b8220c506f69ef"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b3dfca9cd822b34a0b8220c506f69ef">account_exists</a> (const evmc::address &amp;addr) const noexcept -&gt; bool override</td></tr>
 <tr class="separator:a7b3dfca9cd822b34a0b8220c506f69ef"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6d8e6ba8ac105189c314f2e4737f0049" id="r_a6d8e6ba8ac105189c314f2e4737f0049"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d8e6ba8ac105189c314f2e4737f0049">get_storage</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">addr</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::bytes32 &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">key</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; evmc::bytes32 <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">final</a></td></tr>
+<tr class="memitem:a6d8e6ba8ac105189c314f2e4737f0049" id="r_a6d8e6ba8ac105189c314f2e4737f0049"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d8e6ba8ac105189c314f2e4737f0049">get_storage</a> (const evmc::address &amp;addr, const evmc::bytes32 &amp;key) const noexcept -&gt; evmc::bytes32 override final</td></tr>
 <tr class="separator:a6d8e6ba8ac105189c314f2e4737f0049"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab89f00d301697f37dc80ac95312dac04" id="r_ab89f00d301697f37dc80ac95312dac04"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab89f00d301697f37dc80ac95312dac04">set_storage</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">addr</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::bytes32 &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">key</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::bytes32 &amp;value) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">evmc_storage_status</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">final</a></td></tr>
+<tr class="memitem:ab89f00d301697f37dc80ac95312dac04" id="r_ab89f00d301697f37dc80ac95312dac04"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab89f00d301697f37dc80ac95312dac04">set_storage</a> (const evmc::address &amp;addr, const evmc::bytes32 &amp;key, const evmc::bytes32 &amp;value) noexcept -&gt; evmc_storage_status override final</td></tr>
 <tr class="separator:ab89f00d301697f37dc80ac95312dac04"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a30c294fee9a7811ef8df97e9c1a9a13a" id="r_a30c294fee9a7811ef8df97e9c1a9a13a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a30c294fee9a7811ef8df97e9c1a9a13a">get_balance</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">addr</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; evmc::uint256be <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">final</a></td></tr>
+<tr class="memitem:a30c294fee9a7811ef8df97e9c1a9a13a" id="r_a30c294fee9a7811ef8df97e9c1a9a13a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a30c294fee9a7811ef8df97e9c1a9a13a">get_balance</a> (const evmc::address &amp;addr) const noexcept -&gt; evmc::uint256be override final</td></tr>
 <tr class="separator:a30c294fee9a7811ef8df97e9c1a9a13a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac9c06f0bed88df006731e5ae8d8b71e4" id="r_ac9c06f0bed88df006731e5ae8d8b71e4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9c06f0bed88df006731e5ae8d8b71e4">get_code_size</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">addr</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">final</a></td></tr>
+<tr class="memitem:ac9c06f0bed88df006731e5ae8d8b71e4" id="r_ac9c06f0bed88df006731e5ae8d8b71e4"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9c06f0bed88df006731e5ae8d8b71e4">get_code_size</a> (const evmc::address &amp;addr) const noexcept -&gt; size_t override final</td></tr>
 <tr class="separator:ac9c06f0bed88df006731e5ae8d8b71e4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3f9fa425ee648958aa9f50eb11c22c0f" id="r_a3f9fa425ee648958aa9f50eb11c22c0f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f9fa425ee648958aa9f50eb11c22c0f">get_code_hash</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">addr</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; evmc::bytes32 <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">final</a></td></tr>
+<tr class="memitem:a3f9fa425ee648958aa9f50eb11c22c0f" id="r_a3f9fa425ee648958aa9f50eb11c22c0f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f9fa425ee648958aa9f50eb11c22c0f">get_code_hash</a> (const evmc::address &amp;addr) const noexcept -&gt; evmc::bytes32 override final</td></tr>
 <tr class="separator:a3f9fa425ee648958aa9f50eb11c22c0f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9b1c55194961d320617db59e09792d34" id="r_a9b1c55194961d320617db59e09792d34"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b1c55194961d320617db59e09792d34">copy_code</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">addr</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">code_offset</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint8_t</a> *<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">buffer_data</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">buffer_size</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">final</a></td></tr>
+<tr class="memitem:a9b1c55194961d320617db59e09792d34" id="r_a9b1c55194961d320617db59e09792d34"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b1c55194961d320617db59e09792d34">copy_code</a> (const evmc::address &amp;addr, size_t code_offset, uint8_t *buffer_data, size_t buffer_size) const noexcept -&gt; size_t override final</td></tr>
 <tr class="separator:a9b1c55194961d320617db59e09792d34"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aba8533e5fa4d7895cf6b998a8999c903" id="r_aba8533e5fa4d7895cf6b998a8999c903"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba8533e5fa4d7895cf6b998a8999c903">selfdestruct</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">addr</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">beneficiary</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">final</a></td></tr>
+<tr class="memitem:aba8533e5fa4d7895cf6b998a8999c903" id="r_aba8533e5fa4d7895cf6b998a8999c903"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba8533e5fa4d7895cf6b998a8999c903">selfdestruct</a> (const evmc::address &amp;addr, const evmc::address &amp;beneficiary) noexcept -&gt; bool override final</td></tr>
 <tr class="separator:aba8533e5fa4d7895cf6b998a8999c903"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9e4bcec2a23a45da7923058f64c798c7" id="r_a9e4bcec2a23a45da7923058f64c798c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e4bcec2a23a45da7923058f64c798c7">call</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">evmc_message</a> &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">msg</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; evmc::Result <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">final</a></td></tr>
+<tr class="memitem:a9e4bcec2a23a45da7923058f64c798c7" id="r_a9e4bcec2a23a45da7923058f64c798c7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e4bcec2a23a45da7923058f64c798c7">call</a> (const evmc_message &amp;msg) noexcept -&gt; evmc::Result override final</td></tr>
 <tr class="separator:a9e4bcec2a23a45da7923058f64c798c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a57c75798b96186016d39baffc96456fb" id="r_a57c75798b96186016d39baffc96456fb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57c75798b96186016d39baffc96456fb">get_tx_context</a> () <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">evmc_tx_context</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">final</a></td></tr>
+<tr class="memitem:a57c75798b96186016d39baffc96456fb" id="r_a57c75798b96186016d39baffc96456fb"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57c75798b96186016d39baffc96456fb">get_tx_context</a> () const noexcept -&gt; evmc_tx_context override final</td></tr>
 <tr class="separator:a57c75798b96186016d39baffc96456fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa28762762bb5097a8695bab14f3ada69" id="r_aa28762762bb5097a8695bab14f3ada69"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa28762762bb5097a8695bab14f3ada69">get_block_hash</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">int64_t</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">number</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; evmc::bytes32 <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">final</a></td></tr>
+<tr class="memitem:aa28762762bb5097a8695bab14f3ada69" id="r_aa28762762bb5097a8695bab14f3ada69"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa28762762bb5097a8695bab14f3ada69">get_block_hash</a> (int64_t number) const noexcept -&gt; evmc::bytes32 override final</td></tr>
 <tr class="separator:aa28762762bb5097a8695bab14f3ada69"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab10d0df32dead864870326507448ee37" id="r_ab10d0df32dead864870326507448ee37"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab10d0df32dead864870326507448ee37">emit_log</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">addr</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint8_t</a> *data, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">data_size</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::bytes32 <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">topics</a>[], <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">topics_count</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">final</a></td></tr>
+<tr class="memitem:ab10d0df32dead864870326507448ee37" id="r_ab10d0df32dead864870326507448ee37"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab10d0df32dead864870326507448ee37">emit_log</a> (const evmc::address &amp;addr, const uint8_t *data, size_t data_size, const evmc::bytes32 topics[], size_t topics_count) noexcept override final</td></tr>
 <tr class="separator:ab10d0df32dead864870326507448ee37"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ae65aa2d919b459f601a0ad7bfbf3a167" id="r_ae65aa2d919b459f601a0ad7bfbf3a167"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae65aa2d919b459f601a0ad7bfbf3a167">access_account</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">addr</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">evmc_access_status</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">final</a></td></tr>
+<tr class="memitem:ae65aa2d919b459f601a0ad7bfbf3a167" id="r_ae65aa2d919b459f601a0ad7bfbf3a167"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae65aa2d919b459f601a0ad7bfbf3a167">access_account</a> (const evmc::address &amp;addr) noexcept -&gt; evmc_access_status override final</td></tr>
 <tr class="separator:ae65aa2d919b459f601a0ad7bfbf3a167"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9cfb97c67f2bc952d593c6ec91a6c152" id="r_a9cfb97c67f2bc952d593c6ec91a6c152"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9cfb97c67f2bc952d593c6ec91a6c152">access_storage</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">addr</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::bytes32 &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">key</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">evmc_access_status</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">final</a></td></tr>
+<tr class="memitem:a9cfb97c67f2bc952d593c6ec91a6c152" id="r_a9cfb97c67f2bc952d593c6ec91a6c152"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9cfb97c67f2bc952d593c6ec91a6c152">access_storage</a> (const evmc::address &amp;addr, const evmc::bytes32 &amp;key) noexcept -&gt; evmc_access_status override final</td></tr>
 <tr class="separator:a9cfb97c67f2bc952d593c6ec91a6c152"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a046cf2deac12d14addb8dce046673871" id="r_a046cf2deac12d14addb8dce046673871"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a046cf2deac12d14addb8dce046673871">get_log_index_keys</a> () <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> -&gt; std::vector&lt; <a class="el" href="classcbdc_1_1buffer.html">cbdc::buffer</a> &gt;</td></tr>
-<tr class="memdesc:a046cf2deac12d14addb8dce046673871"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the keys of the log indexes - these are <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5" title="A collection of RLP values.">sha256(addr, ticket)</a> and will get value 1 - to indicate there are logs for the given address in the given ticket.  <br /></td></tr>
+<tr class="memitem:a046cf2deac12d14addb8dce046673871" id="r_a046cf2deac12d14addb8dce046673871"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a046cf2deac12d14addb8dce046673871">get_log_index_keys</a> () const -&gt; std::vector&lt; <a class="el" href="classcbdc_1_1buffer.html">cbdc::buffer</a> &gt;</td></tr>
+<tr class="memdesc:a046cf2deac12d14addb8dce046673871"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the keys of the log indexes - these are sha256(addr, ticket) and will get value 1 - to indicate there are logs for the given address in the given ticket.  <br /></td></tr>
 <tr class="separator:a046cf2deac12d14addb8dce046673871"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:af1532d18ed3d25ee949126ccfb1089db" id="r_af1532d18ed3d25ee949126ccfb1089db"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1532d18ed3d25ee949126ccfb1089db">get_state_updates</a> () <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> -&gt; <a class="el" href="namespacecbdc_1_1parsec_1_1runtime__locking__shard.html#ac15979ae360f753028e76cd968394d86">runtime_locking_shard::state_update_type</a></td></tr>
+<tr class="memitem:af1532d18ed3d25ee949126ccfb1089db" id="r_af1532d18ed3d25ee949126ccfb1089db"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1532d18ed3d25ee949126ccfb1089db">get_state_updates</a> () const -&gt; <a class="el" href="namespacecbdc_1_1parsec_1_1runtime__locking__shard.html#ac15979ae360f753028e76cd968394d86">runtime_locking_shard::state_update_type</a></td></tr>
 <tr class="memdesc:af1532d18ed3d25ee949126ccfb1089db"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the changes to the state resulting from transaction execution.  <br /></td></tr>
 <tr class="separator:af1532d18ed3d25ee949126ccfb1089db"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a219acabf12c7bfb3df7ed24fc9d49f40" id="r_a219acabf12c7bfb3df7ed24fc9d49f40"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a219acabf12c7bfb3df7ed24fc9d49f40">should_retry</a> () <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a></td></tr>
+<tr class="memitem:a219acabf12c7bfb3df7ed24fc9d49f40" id="r_a219acabf12c7bfb3df7ed24fc9d49f40"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a219acabf12c7bfb3df7ed24fc9d49f40">should_retry</a> () const -&gt; bool</td></tr>
 <tr class="memdesc:a219acabf12c7bfb3df7ed24fc9d49f40"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns whether the transaction needs to be retried due to a transient error.  <br /></td></tr>
 <tr class="separator:a219acabf12c7bfb3df7ed24fc9d49f40"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a60bc4aeea056c85caa56de76a3b5fcf2" id="r_a60bc4aeea056c85caa56de76a3b5fcf2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a60bc4aeea056c85caa56de76a3b5fcf2">insert_account</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">addr</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="structcbdc_1_1parsec_1_1agent_1_1runner_1_1evm__account.html">evm_account</a> &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">acc</a>)</td></tr>
+<tr class="memitem:a60bc4aeea056c85caa56de76a3b5fcf2" id="r_a60bc4aeea056c85caa56de76a3b5fcf2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a60bc4aeea056c85caa56de76a3b5fcf2">insert_account</a> (const evmc::address &amp;addr, const <a class="el" href="structcbdc_1_1parsec_1_1agent_1_1runner_1_1evm__account.html">evm_account</a> &amp;acc)</td></tr>
 <tr class="memdesc:a60bc4aeea056c85caa56de76a3b5fcf2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Inserts an account into the host.  <br /></td></tr>
 <tr class="separator:a60bc4aeea056c85caa56de76a3b5fcf2"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5830a036d36432dcfc3254f15bab7f4e" id="r_a5830a036d36432dcfc3254f15bab7f4e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5830a036d36432dcfc3254f15bab7f4e">finalize</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">int64_t</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">gas_left</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">int64_t</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">gas_used</a>)</td></tr>
+<tr class="memitem:a5830a036d36432dcfc3254f15bab7f4e" id="r_a5830a036d36432dcfc3254f15bab7f4e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5830a036d36432dcfc3254f15bab7f4e">finalize</a> (int64_t gas_left, int64_t gas_used)</td></tr>
 <tr class="memdesc:a5830a036d36432dcfc3254f15bab7f4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finalizes the state updates resulting from the transaction.  <br /></td></tr>
 <tr class="separator:a5830a036d36432dcfc3254f15bab7f4e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a667355b47aa6436680760b6e97f933b4" id="r_a667355b47aa6436680760b6e97f933b4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a667355b47aa6436680760b6e97f933b4">revert</a> ()</td></tr>
+<tr class="memitem:a667355b47aa6436680760b6e97f933b4" id="r_a667355b47aa6436680760b6e97f933b4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a667355b47aa6436680760b6e97f933b4">revert</a> ()</td></tr>
 <tr class="memdesc:a667355b47aa6436680760b6e97f933b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set the state updates to revert the transaction changes due to a contract error.  <br /></td></tr>
 <tr class="separator:a667355b47aa6436680760b6e97f933b4"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6cf0fd9ce9cbec3fdfb7557d4d74be61" id="r_a6cf0fd9ce9cbec3fdfb7557d4d74be61"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6cf0fd9ce9cbec3fdfb7557d4d74be61">ticket_number_key</a> (std::optional&lt; <a class="el" href="classcbdc_1_1parsec_1_1agent_1_1runner_1_1interface.html#ad281d7a5c2939bdb4bad95fc40d441cd">interface::ticket_number_type</a> &gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">tn</a>=std::nullopt) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> -&gt; <a class="el" href="classcbdc_1_1buffer.html">cbdc::buffer</a></td></tr>
+<tr class="memitem:a6cf0fd9ce9cbec3fdfb7557d4d74be61" id="r_a6cf0fd9ce9cbec3fdfb7557d4d74be61"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6cf0fd9ce9cbec3fdfb7557d4d74be61">ticket_number_key</a> (std::optional&lt; <a class="el" href="classcbdc_1_1parsec_1_1agent_1_1runner_1_1interface.html#ad281d7a5c2939bdb4bad95fc40d441cd">interface::ticket_number_type</a> &gt; tn=std::nullopt) const -&gt; <a class="el" href="classcbdc_1_1buffer.html">cbdc::buffer</a></td></tr>
 <tr class="memdesc:a6cf0fd9ce9cbec3fdfb7557d4d74be61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the key for the host's ticket number, which is the hash of the ticket number's serialized representation to uniformly distribute all ticket-to-tx mappings across the shards.  <br /></td></tr>
 <tr class="separator:a6cf0fd9ce9cbec3fdfb7557d4d74be61"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab652294fefa609ac468f74a08e4ffaca" id="r_ab652294fefa609ac468f74a08e4ffaca"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab652294fefa609ac468f74a08e4ffaca">log_index_key</a> (evmc::address <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">addr</a>, std::optional&lt; <a class="el" href="classcbdc_1_1parsec_1_1agent_1_1runner_1_1interface.html#ad281d7a5c2939bdb4bad95fc40d441cd">interface::ticket_number_type</a> &gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">tn</a>=std::nullopt) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> -&gt; <a class="el" href="classcbdc_1_1buffer.html">cbdc::buffer</a></td></tr>
+<tr class="memitem:ab652294fefa609ac468f74a08e4ffaca" id="r_ab652294fefa609ac468f74a08e4ffaca"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab652294fefa609ac468f74a08e4ffaca">log_index_key</a> (evmc::address addr, std::optional&lt; <a class="el" href="classcbdc_1_1parsec_1_1agent_1_1runner_1_1interface.html#ad281d7a5c2939bdb4bad95fc40d441cd">interface::ticket_number_type</a> &gt; tn=std::nullopt) const -&gt; <a class="el" href="classcbdc_1_1buffer.html">cbdc::buffer</a></td></tr>
 <tr class="memdesc:ab652294fefa609ac468f74a08e4ffaca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the key for the indicator of the existence of logs for a particular address at a particular ticket.  <br /></td></tr>
 <tr class="separator:ab652294fefa609ac468f74a08e4ffaca"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -199,7 +199,7 @@ Public Member Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">using</a> <a class="el" href="#afaca3504c0e01f709848eaa4ae09f176">cbdc::parsec::agent::runner::evm_host::indexed_logs_type</a> = std::unordered_map&lt;evmc::address, std::vector&lt;<a class="el" href="structcbdc_1_1parsec_1_1agent_1_1runner_1_1evm__log.html">evm_log</a>&gt;&gt;</td>
+          <td class="memname">using <a class="el" href="#afaca3504c0e01f709848eaa4ae09f176">cbdc::parsec::agent::runner::evm_host::indexed_logs_type</a> = std::unordered_map&lt;evmc::address, std::vector&lt;<a class="el" href="structcbdc_1_1parsec_1_1agent_1_1runner_1_1evm__log.html">evm_log</a>&gt;&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -228,7 +228,7 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">evmc_tx_context</a></td>          <td class="paramname"><span class="paramname"><em>tx_context</em>, </span></td>
+          <td class="paramtype">evmc_tx_context</td>          <td class="paramname"><span class="paramname"><em>tx_context</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -238,7 +238,7 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a></td>          <td class="paramname"><span class="paramname"><em>is_readonly_run</em>, </span></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>is_readonly_run</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -278,10 +278,10 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::access_account </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::access_account </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em></span></td><td>)</td>
-          <td> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">evmc_access_status</a></td>
+          <td class="paramtype">const evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em></span></td><td>)</td>
+          <td> -&gt; evmc_access_status</td>
         </tr>
       </table>
   </td>
@@ -293,7 +293,7 @@ Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00396">396</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
+<p class="reference">References <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -317,14 +317,14 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::access_storage </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::access_storage </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
+          <td class="paramtype">const evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::bytes32 &amp;</td>          <td class="paramname"><span class="paramname"><em>key</em></span>&#160;) -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">evmc_access_status</a></td>
+          <td class="paramtype">const evmc::bytes32 &amp;</td>          <td class="paramname"><span class="paramname"><em>key</em></span>&#160;) -&gt; evmc_access_status</td>
         </tr>
       </table>
   </td>
@@ -336,7 +336,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00406">406</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
+<p class="reference">References <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -360,10 +360,10 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::account_exists </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::account_exists </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em></span></td><td>)</td>
-          <td> const -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a></td>
+          <td class="paramtype">const evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em></span></td><td>)</td>
+          <td> const -&gt; bool</td>
         </tr>
       </table>
   </td>
@@ -375,7 +375,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00083">83</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
+<p class="reference">References <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -399,9 +399,9 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::call </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::call </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">evmc_message</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>msg</em></span></td><td>)</td>
+          <td class="paramtype">const evmc_message &amp;</td>          <td class="paramname"><span class="paramname"><em>msg</em></span></td><td>)</td>
           <td> -&gt; evmc::Result</td>
         </tr>
       </table>
@@ -414,7 +414,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00300">300</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4ea7f2db423a49b305459147332fb01cf87">cbdc::buffer</a>, <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>, and <a class="el" href="namespacecbdc_1_1parsec.html#aa6e5f076020399a54c18c49b8d2e89b3a84a0f3455dcca894ace136be62efa292">cbdc::parsec::transfer</a>.</p>
+<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4ea7f2db423a49b305459147332fb01cf87">cbdc::buffer</a>, <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>, and <a class="el" href="namespacecbdc_1_1parsec.html#aa6e5f076020399a54c18c49b8d2e89b3a84a0f3455dcca894ace136be62efa292">cbdc::parsec::transfer</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -438,24 +438,24 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::copy_code </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::copy_code </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
+          <td class="paramtype">const evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a></td>          <td class="paramname"><span class="paramname"><em>code_offset</em>, </span></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>code_offset</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint8_t</a> *</td>          <td class="paramname"><span class="paramname"><em>buffer_data</em>, </span></td>
+          <td class="paramtype">uint8_t *</td>          <td class="paramname"><span class="paramname"><em>buffer_data</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a></td>          <td class="paramname"><span class="paramname"><em>buffer_size</em></span>&#160;) const -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>buffer_size</em></span>&#160;) const -&gt; size_t</td>
         </tr>
       </table>
   </td>
@@ -467,7 +467,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00192">192</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
+<p class="reference">References <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -491,29 +491,29 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a> cbdc::parsec::agent::runner::evm_host::emit_log </td>
+          <td class="memname">void cbdc::parsec::agent::runner::evm_host::emit_log </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
+          <td class="paramtype">const evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint8_t</a> *</td>          <td class="paramname"><span class="paramname"><em>data</em>, </span></td>
+          <td class="paramtype">const uint8_t *</td>          <td class="paramname"><span class="paramname"><em>data</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a></td>          <td class="paramname"><span class="paramname"><em>data_size</em>, </span></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>data_size</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::bytes32</td>          <td class="paramname"><span class="paramname"><em>topics</em>[], </span></td>
+          <td class="paramtype">const evmc::bytes32</td>          <td class="paramname"><span class="paramname"><em>topics</em>[], </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a></td>          <td class="paramname"><span class="paramname"><em>topics_count</em></span>&#160;)</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>topics_count</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -525,8 +525,6 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00378">378</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>.</p>
-
 </div>
 </div>
 <a id="a5830a036d36432dcfc3254f15bab7f4e" name="a5830a036d36432dcfc3254f15bab7f4e"></a>
@@ -536,14 +534,14 @@ Here is the call graph for this function:</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a> cbdc::parsec::agent::runner::evm_host::finalize </td>
+          <td class="memname">void cbdc::parsec::agent::runner::evm_host::finalize </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">int64_t</a></td>          <td class="paramname"><span class="paramname"><em>gas_left</em>, </span></td>
+          <td class="paramtype">int64_t</td>          <td class="paramname"><span class="paramname"><em>gas_left</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">int64_t</a></td>          <td class="paramname"><span class="paramname"><em>gas_used</em></span>&#160;)</td>
+          <td class="paramtype">int64_t</td>          <td class="paramname"><span class="paramname"><em>gas_used</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -559,7 +557,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00568">568</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, <a class="el" href="parsec_2agent_2runners_2evm_2messages_8hpp_source.html#l00116">cbdc::parsec::agent::runner::evm_tx_receipt::m_gas_used</a>, and <a class="el" href="parsec_2agent_2runners_2evm_2messages_8hpp_source.html#l00127">cbdc::parsec::agent::runner::evm_tx_receipt::m_timestamp</a>.</p>
+<p class="reference">References <a class="el" href="parsec_2agent_2runners_2evm_2messages_8hpp_source.html#l00116">cbdc::parsec::agent::runner::evm_tx_receipt::m_gas_used</a>, and <a class="el" href="parsec_2agent_2runners_2evm_2messages_8hpp_source.html#l00127">cbdc::parsec::agent::runner::evm_tx_receipt::m_timestamp</a>.</p>
 
 </div>
 </div>
@@ -573,9 +571,9 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::get_balance </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::get_balance </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em></span></td><td>)</td>
+          <td class="paramtype">const evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em></span></td><td>)</td>
           <td> const -&gt; evmc::uint256be</td>
         </tr>
       </table>
@@ -588,7 +586,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00150">150</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
+<p class="reference">References <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -612,9 +610,9 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::get_block_hash </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::get_block_hash </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">int64_t</a></td>          <td class="paramname"><span class="paramname"><em>number</em></span></td><td>)</td>
+          <td class="paramtype">int64_t</td>          <td class="paramname"><span class="paramname"><em>number</em></span></td><td>)</td>
           <td> const -&gt; evmc::bytes32</td>
         </tr>
       </table>
@@ -639,9 +637,9 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::get_code_hash </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::get_code_hash </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em></span></td><td>)</td>
+          <td class="paramtype">const evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em></span></td><td>)</td>
           <td> const -&gt; evmc::bytes32</td>
         </tr>
       </table>
@@ -654,7 +652,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00175">175</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
+<p class="reference">References <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -678,10 +676,10 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::get_code_size </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::get_code_size </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em></span></td><td>)</td>
-          <td> const -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a></td>
+          <td class="paramtype">const evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em></span></td><td>)</td>
+          <td> const -&gt; size_t</td>
         </tr>
       </table>
   </td>
@@ -693,7 +691,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00162">162</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
+<p class="reference">References <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -714,7 +712,7 @@ Here is the call graph for this function:</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::get_log_index_keys </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::get_log_index_keys </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"></span></td><td>)</td>
           <td> const -&gt; std::vector&lt;<a class="el" href="classcbdc_1_1buffer.html">cbdc::buffer</a>&gt;</td>
@@ -722,12 +720,12 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Return the keys of the log indexes - these are <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5" title="A collection of RLP values.">sha256(addr, ticket)</a> and will get value 1 - to indicate there are logs for the given address in the given ticket. </p>
+<p>Return the keys of the log indexes - these are sha256(addr, ticket) and will get value 1 - to indicate there are logs for the given address in the given ticket. </p>
 <p>The logs for the specific ticket can then be fetched and filtered on topic and address. </p><dl class="section return"><dt>Returns</dt><dd>list of keys to set to 1 for the log index </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00452">452</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="host_8cpp_source.html#l00435">log_index_key()</a>.</p>
+<p class="reference">References <a class="el" href="host_8cpp_source.html#l00435">log_index_key()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -752,7 +750,7 @@ Here is the call graph for this function:</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::get_state_updates </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::get_state_updates </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"></span></td><td>)</td>
           <td> const -&gt; <a class="el" href="namespacecbdc_1_1parsec_1_1runtime__locking__shard.html#ac15979ae360f753028e76cd968394d86">runtime_locking_shard::state_update_type</a></td>
@@ -765,7 +763,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00473">473</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4ea7f2db423a49b305459147332fb01cf87">cbdc::buffer</a>, <a class="el" href="host_8cpp_source.html#l00435">log_index_key()</a>, <a class="el" href="util_2raft_2util_8hpp_source.html#l00020">cbdc::make_buffer()</a>, <a class="el" href="host_8cpp_source.html#l00419">ticket_number_key()</a>, and <a class="el" href="parsec_2agent_2runners_2evm_2serialization_8cpp_source.html#l00021">cbdc::parsec::agent::runner::tx_id()</a>.</p>
+<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4ea7f2db423a49b305459147332fb01cf87">cbdc::buffer</a>, <a class="el" href="host_8cpp_source.html#l00435">log_index_key()</a>, <a class="el" href="util_2raft_2util_8hpp_source.html#l00020">cbdc::make_buffer()</a>, <a class="el" href="host_8cpp_source.html#l00419">ticket_number_key()</a>, and <a class="el" href="parsec_2agent_2runners_2evm_2serialization_8cpp_source.html#l00021">cbdc::parsec::agent::runner::tx_id()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -811,14 +809,14 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::get_storage </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::get_storage </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
+          <td class="paramtype">const evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::bytes32 &amp;</td>          <td class="paramname"><span class="paramname"><em>key</em></span>&#160;) const -&gt; evmc::bytes32</td>
+          <td class="paramtype">const evmc::bytes32 &amp;</td>          <td class="paramname"><span class="paramname"><em>key</em></span>&#160;) const -&gt; evmc::bytes32</td>
         </tr>
       </table>
   </td>
@@ -830,7 +828,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00095">95</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
+<p class="reference">References <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -854,10 +852,10 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::get_tx_context </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::get_tx_context </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"></span></td><td>)</td>
-          <td> const -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">evmc_tx_context</a></td>
+          <td> const -&gt; evmc_tx_context</td>
         </tr>
       </table>
   </td>
@@ -878,14 +876,14 @@ Here is the call graph for this function:</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a> cbdc::parsec::agent::runner::evm_host::insert_account </td>
+          <td class="memname">void cbdc::parsec::agent::runner::evm_host::insert_account </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
+          <td class="paramtype">const evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="structcbdc_1_1parsec_1_1agent_1_1runner_1_1evm__account.html">evm_account</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>acc</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="structcbdc_1_1parsec_1_1agent_1_1runner_1_1evm__account.html">evm_account</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>acc</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -901,8 +899,6 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00533">533</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>.</p>
-
 </div>
 </div>
 <a id="ab652294fefa609ac468f74a08e4ffaca" name="ab652294fefa609ac468f74a08e4ffaca"></a>
@@ -912,7 +908,7 @@ Here is the call graph for this function:</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::log_index_key </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::log_index_key </td>
           <td>(</td>
           <td class="paramtype">evmc::address</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
         </tr>
@@ -928,7 +924,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00435">435</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="util_2raft_2util_8hpp_source.html#l00020">cbdc::make_buffer()</a>.</p>
+<p class="reference">References <a class="el" href="util_2raft_2util_8hpp_source.html#l00020">cbdc::make_buffer()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="host_8cpp_source.html#l00452">get_log_index_keys()</a>, and <a class="el" href="host_8cpp_source.html#l00473">get_state_updates()</a>.</p>
 <div class="dynheader">
@@ -953,7 +949,7 @@ Here is the call graph for this function:</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a> cbdc::parsec::agent::runner::evm_host::revert </td>
+          <td class="memname">void cbdc::parsec::agent::runner::evm_host::revert </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"></span></td><td>)</td>
           <td></td>
@@ -977,14 +973,14 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::selfdestruct </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::selfdestruct </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
+          <td class="paramtype">const evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>beneficiary</em></span>&#160;) -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a></td>
+          <td class="paramtype">const evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>beneficiary</em></span>&#160;) -&gt; bool</td>
         </tr>
       </table>
   </td>
@@ -996,7 +992,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00217">217</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>, and <a class="el" href="namespacecbdc_1_1parsec.html#aa6e5f076020399a54c18c49b8d2e89b3a84a0f3455dcca894ace136be62efa292">cbdc::parsec::transfer</a>.</p>
+<p class="reference">References <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>, and <a class="el" href="namespacecbdc_1_1parsec.html#aa6e5f076020399a54c18c49b8d2e89b3a84a0f3455dcca894ace136be62efa292">cbdc::parsec::transfer</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1020,19 +1016,19 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::set_storage </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::set_storage </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
+          <td class="paramtype">const evmc::address &amp;</td>          <td class="paramname"><span class="paramname"><em>addr</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::bytes32 &amp;</td>          <td class="paramname"><span class="paramname"><em>key</em>, </span></td>
+          <td class="paramtype">const evmc::bytes32 &amp;</td>          <td class="paramname"><span class="paramname"><em>key</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> evmc::bytes32 &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;) -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">evmc_storage_status</a></td>
+          <td class="paramtype">const evmc::bytes32 &amp;</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;) -&gt; evmc_storage_status</td>
         </tr>
       </table>
   </td>
@@ -1044,7 +1040,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00104">104</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
+<p class="reference">References <a class="el" href="agent_2runners_2evm_2util_8cpp_source.html#l00027">cbdc::parsec::agent::runner::to_hex()</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1065,10 +1061,10 @@ Here is the call graph for this function:</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::should_retry </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::should_retry </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"></span></td><td>)</td>
-          <td> const -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a></td>
+          <td> const -&gt; bool</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -1087,7 +1083,7 @@ Here is the call graph for this function:</div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::agent::runner::evm_host::ticket_number_key </td>
+          <td class="memname">auto cbdc::parsec::agent::runner::evm_host::ticket_number_key </td>
           <td>(</td>
           <td class="paramtype">std::optional&lt; <a class="el" href="classcbdc_1_1parsec_1_1agent_1_1runner_1_1interface.html#ad281d7a5c2939bdb4bad95fc40d441cd">interface::ticket_number_type</a> &gt;</td>          <td class="paramname"><span class="paramname"><em>tn</em><span class="paramdefsep"> = </span><span class="paramdefval">std::nullopt</span></span></td><td>)</td>
           <td> const -&gt; <a class="el" href="classcbdc_1_1buffer.html">cbdc::buffer</a></td>
@@ -1100,7 +1096,7 @@ Here is the call graph for this function:</div>
 
 <p class="definition">Definition at line <a class="el" href="host_8cpp_source.html#l00419">419</a> of file <a class="el" href="host_8cpp_source.html">host.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="util_2raft_2util_8hpp_source.html#l00020">cbdc::make_buffer()</a>.</p>
+<p class="reference">References <a class="el" href="util_2raft_2util_8hpp_source.html#l00020">cbdc::make_buffer()</a>.</p>
 
 <p class="reference">Referenced by <a class="el" href="host_8cpp_source.html#l00473">get_state_updates()</a>.</p>
 <div class="dynheader">

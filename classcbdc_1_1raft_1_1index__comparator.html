@@ -124,16 +124,16 @@ Collaboration diagram for cbdc::raft::index_comparator:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a36770415fd8d60408dd4606203da8dc5" id="r_a36770415fd8d60408dd4606203da8dc5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a36770415fd8d60408dd4606203da8dc5">Compare</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> leveldb::Slice &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">a</a>, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> leveldb::Slice &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">b</a>) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">int</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a></td></tr>
+<tr class="memitem:a36770415fd8d60408dd4606203da8dc5" id="r_a36770415fd8d60408dd4606203da8dc5"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a36770415fd8d60408dd4606203da8dc5">Compare</a> (const leveldb::Slice &amp;a, const leveldb::Slice &amp;b) const -&gt; int override</td></tr>
 <tr class="memdesc:a36770415fd8d60408dd4606203da8dc5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compare the order of the two given LevelDB keys when converted to uint64_t.  <br /></td></tr>
 <tr class="separator:a36770415fd8d60408dd4606203da8dc5"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a61abfad8938c9f438364397d5a673849" id="r_a61abfad8938c9f438364397d5a673849"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61abfad8938c9f438364397d5a673849">Name</a> () <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">char</a> *<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a></td></tr>
+<tr class="memitem:a61abfad8938c9f438364397d5a673849" id="r_a61abfad8938c9f438364397d5a673849"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61abfad8938c9f438364397d5a673849">Name</a> () const -&gt; const char *override</td></tr>
 <tr class="memdesc:a61abfad8938c9f438364397d5a673849"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return the comparator name.  <br /></td></tr>
 <tr class="separator:a61abfad8938c9f438364397d5a673849"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a00fefe0bfbdf8d6896af9a02bcc50fd8" id="r_a00fefe0bfbdf8d6896af9a02bcc50fd8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a00fefe0bfbdf8d6896af9a02bcc50fd8">FindShortestSeparator</a> (std::string *, <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> leveldb::Slice &amp;) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a></td></tr>
+<tr class="memitem:a00fefe0bfbdf8d6896af9a02bcc50fd8" id="r_a00fefe0bfbdf8d6896af9a02bcc50fd8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a00fefe0bfbdf8d6896af9a02bcc50fd8">FindShortestSeparator</a> (std::string *, const leveldb::Slice &amp;) const override</td></tr>
 <tr class="memdesc:a00fefe0bfbdf8d6896af9a02bcc50fd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Not implemented.  <br /></td></tr>
 <tr class="separator:a00fefe0bfbdf8d6896af9a02bcc50fd8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1e5af5bb4012b6ee31280873709937a2" id="r_a1e5af5bb4012b6ee31280873709937a2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e5af5bb4012b6ee31280873709937a2">FindShortSuccessor</a> (std::string *) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">override</a></td></tr>
+<tr class="memitem:a1e5af5bb4012b6ee31280873709937a2" id="r_a1e5af5bb4012b6ee31280873709937a2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e5af5bb4012b6ee31280873709937a2">FindShortSuccessor</a> (std::string *) const override</td></tr>
 <tr class="memdesc:a1e5af5bb4012b6ee31280873709937a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Not implemented.  <br /></td></tr>
 <tr class="separator:a1e5af5bb4012b6ee31280873709937a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -152,14 +152,14 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::raft::index_comparator::Compare </td>
+          <td class="memname">auto cbdc::raft::index_comparator::Compare </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> leveldb::Slice &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em>, </span></td>
+          <td class="paramtype">const leveldb::Slice &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em>, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> leveldb::Slice &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;) const -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">int</a></td>
+          <td class="paramtype">const leveldb::Slice &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;) const -&gt; int</td>
         </tr>
       </table>
   </td>
@@ -181,8 +181,6 @@ Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="index__comparator_8cpp_source.html#l00013">13</a> of file <a class="el" href="index__comparator_8cpp_source.html">index_comparator.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>.</p>
-
 </div>
 </div>
 <a id="a00fefe0bfbdf8d6896af9a02bcc50fd8" name="a00fefe0bfbdf8d6896af9a02bcc50fd8"></a>
@@ -195,14 +193,14 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a> cbdc::raft::index_comparator::FindShortestSeparator </td>
+          <td class="memname">void cbdc::raft::index_comparator::FindShortestSeparator </td>
           <td>(</td>
           <td class="paramtype">std::string *</td>          <td class="paramname"><span class="paramname">, </span></td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> leveldb::Slice &amp;</td>          <td class="paramname"><span class="paramname"></span>&#160;) const</td>
+          <td class="paramtype">const leveldb::Slice &amp;</td>          <td class="paramname"><span class="paramname"></span>&#160;) const</td>
         </tr>
       </table>
   </td>
@@ -228,7 +226,7 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a> cbdc::raft::index_comparator::FindShortSuccessor </td>
+          <td class="memname">void cbdc::raft::index_comparator::FindShortSuccessor </td>
           <td>(</td>
           <td class="paramtype">std::string *</td>          <td class="paramname"><span class="paramname"></span></td><td>)</td>
           <td> const</td>
@@ -257,10 +255,10 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::raft::index_comparator::Name </td>
+          <td class="memname">auto cbdc::raft::index_comparator::Name </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"></span></td><td>)</td>
-          <td> const -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">char</a>*</td>
+          <td> const -&gt; const char*</td>
         </tr>
       </table>
   </td>

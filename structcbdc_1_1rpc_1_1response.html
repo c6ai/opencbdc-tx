@@ -117,12 +117,12 @@ Data Fields</h2></td></tr>
 <tr class="memitem:a1e4dec8290d7031124acd9b8098294ff" id="r_a1e4dec8290d7031124acd9b8098294ff"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structcbdc_1_1rpc_1_1header.html">header</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e4dec8290d7031124acd9b8098294ff">m_header</a> {}</td></tr>
 <tr class="memdesc:a1e4dec8290d7031124acd9b8098294ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Response header.  <br /></td></tr>
 <tr class="separator:a1e4dec8290d7031124acd9b8098294ff"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aee8c6734419fa8e7b2ed3ec9b6ebbc85" id="r_aee8c6734419fa8e7b2ed3ec9b6ebbc85"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">T</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee8c6734419fa8e7b2ed3ec9b6ebbc85">m_payload</a></td></tr>
+<tr class="memitem:aee8c6734419fa8e7b2ed3ec9b6ebbc85" id="r_aee8c6734419fa8e7b2ed3ec9b6ebbc85"><td class="memItemLeft" align="right" valign="top">std::optional&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee8c6734419fa8e7b2ed3ec9b6ebbc85">m_payload</a></td></tr>
 <tr class="memdesc:aee8c6734419fa8e7b2ed3ec9b6ebbc85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Response payload or std::nullopt if processing the request failed.  <br /></td></tr>
 <tr class="separator:aee8c6734419fa8e7b2ed3ec9b6ebbc85"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><div class="compoundTemplParams">template&lt;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">typename</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">T</a>&gt;<br />
+<div class="textblock"><div class="compoundTemplParams">template&lt;typename T&gt;<br />
 struct cbdc::rpc::response&lt; T &gt;</div><p>RPC response message. </p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -139,10 +139,10 @@ struct cbdc::rpc::response&lt; T &gt;</div><p>RPC response message. </p>
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">typename</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">T</a> &gt; </div>
+template&lt;typename T &gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="structcbdc_1_1rpc_1_1header.html">header</a> <a class="el" href="structcbdc_1_1rpc_1_1response.html">cbdc::rpc::response</a>&lt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">T</a> &gt;::m_header {}</td>
+          <td class="memname"><a class="el" href="structcbdc_1_1rpc_1_1header.html">header</a> <a class="el" href="structcbdc_1_1rpc_1_1response.html">cbdc::rpc::response</a>&lt; T &gt;::m_header {}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -159,10 +159,10 @@ template&lt;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">typename</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">T</a> &gt; </div>
+template&lt;typename T &gt; </div>
       <table class="memname">
         <tr>
-          <td class="memname">std::optional&lt;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">T</a>&gt; <a class="el" href="structcbdc_1_1rpc_1_1response.html">cbdc::rpc::response</a>&lt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">T</a> &gt;::m_payload</td>
+          <td class="memname">std::optional&lt;T&gt; <a class="el" href="structcbdc_1_1rpc_1_1response.html">cbdc::rpc::response</a>&lt; T &gt;::m_payload</td>
         </tr>
       </table>
 </div><div class="memdoc">

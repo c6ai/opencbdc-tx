@@ -123,13 +123,12 @@ Collaboration diagram for cbdc::overloaded&lt; Ts &gt;:</div>
 <div class="textblock"><div class="compoundTemplParams">template&lt;class... Ts&gt;<br />
 struct cbdc::overloaded&lt; Ts &gt;</div><p>Variant handler template. </p>
 <p>Provides template structure for defining handlers for std::variant types in an std::visit function.</p>
-<p>Example: </p><div class="fragment"><div class="line">std::variant&lt;A, B&gt; <a class="code hl_enumvalue" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">somevar</a> = ...;</div>
+<p>Example: </p><div class="fragment"><div class="line">std::variant&lt;A, B&gt; somevar = ...;</div>
 <div class="line">std::visit(<a class="code hl_struct" href="structcbdc_1_1overloaded.html">overloaded</a>{</div>
-<div class="line">               [&amp;](<span class="keyword">const</span> <a class="code hl_enumvalue" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">A</a>&amp;) {...},</div>
-<div class="line">               [&amp;](<span class="keyword">const</span> <a class="code hl_enumvalue" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">B</a>&amp;) {...}</div>
+<div class="line">               [&amp;](<span class="keyword">const</span> A&amp;) {...},</div>
+<div class="line">               [&amp;](<span class="keyword">const</span> B&amp;) {...}</div>
 <div class="line">           },</div>
-<div class="line">           <a class="code hl_enumvalue" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">somevar</a>);</div>
-<div class="ttc" id="anamespacecbdc_html_a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5"><div class="ttname"><a href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::rlp_value_type::array</a></div><div class="ttdeci">@ array</div><div class="ttdoc">A collection of RLP values.</div></div>
+<div class="line">           somevar);</div>
 <div class="ttc" id="astructcbdc_1_1overloaded_html"><div class="ttname"><a href="structcbdc_1_1overloaded.html">cbdc::overloaded</a></div><div class="ttdoc">Variant handler template.</div><div class="ttdef"><b>Definition</b> <a href="variant__overloaded_8hpp_source.html#l00032">variant_overloaded.hpp:32</a></div></div>
 </div><!-- fragment --><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">

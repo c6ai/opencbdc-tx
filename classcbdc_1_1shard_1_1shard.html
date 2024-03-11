@@ -104,19 +104,19 @@ $(function(){initNavTree('classcbdc_1_1shard_1_1shard.html',''); initResizable()
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:adfa110728ba916e1c0970f029947f50a" id="r_adfa110728ba916e1c0970f029947f50a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adfa110728ba916e1c0970f029947f50a">shard</a> (<a class="el" href="namespacecbdc_1_1config.html#af3da3ae68c22f2752249fe1c86524040">config::shard_range_t</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">prefix_range</a>)</td></tr>
+<tr class="memitem:adfa110728ba916e1c0970f029947f50a" id="r_adfa110728ba916e1c0970f029947f50a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adfa110728ba916e1c0970f029947f50a">shard</a> (<a class="el" href="namespacecbdc_1_1config.html#af3da3ae68c22f2752249fe1c86524040">config::shard_range_t</a> prefix_range)</td></tr>
 <tr class="memdesc:adfa110728ba916e1c0970f029947f50a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructor.  <br /></td></tr>
 <tr class="separator:adfa110728ba916e1c0970f029947f50a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a314a6d66cd77b8dc56c21a844e109ff6" id="r_a314a6d66cd77b8dc56c21a844e109ff6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a314a6d66cd77b8dc56c21a844e109ff6">open_db</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> std::string &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">db_dir</a>) -&gt; std::optional&lt; std::string &gt;</td></tr>
+<tr class="memitem:a314a6d66cd77b8dc56c21a844e109ff6" id="r_a314a6d66cd77b8dc56c21a844e109ff6"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a314a6d66cd77b8dc56c21a844e109ff6">open_db</a> (const std::string &amp;db_dir) -&gt; std::optional&lt; std::string &gt;</td></tr>
 <tr class="memdesc:a314a6d66cd77b8dc56c21a844e109ff6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Creates or restores this shard's UTXO database.  <br /></td></tr>
 <tr class="separator:a314a6d66cd77b8dc56c21a844e109ff6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a820b418a77ffef1d5139393409a580e3" id="r_a820b418a77ffef1d5139393409a580e3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a820b418a77ffef1d5139393409a580e3">digest_transaction</a> (<a class="el" href="structcbdc_1_1transaction_1_1compact__tx.html">transaction::compact_tx</a> tx) -&gt; std::variant&lt; <a class="el" href="structcbdc_1_1atomizer_1_1tx__notify__request.html">atomizer::tx_notify_request</a>, <a class="el" href="classcbdc_1_1watchtower_1_1tx__error.html">watchtower::tx_error</a> &gt;</td></tr>
+<tr class="memitem:a820b418a77ffef1d5139393409a580e3" id="r_a820b418a77ffef1d5139393409a580e3"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a820b418a77ffef1d5139393409a580e3">digest_transaction</a> (<a class="el" href="structcbdc_1_1transaction_1_1compact__tx.html">transaction::compact_tx</a> tx) -&gt; std::variant&lt; <a class="el" href="structcbdc_1_1atomizer_1_1tx__notify__request.html">atomizer::tx_notify_request</a>, <a class="el" href="classcbdc_1_1watchtower_1_1tx__error.html">watchtower::tx_error</a> &gt;</td></tr>
 <tr class="memdesc:a820b418a77ffef1d5139393409a580e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks the validity of a provided transaction's inputs, and returns a transaction notification to forward to the atomizer or a transaction error to forward to the watchtower.  <br /></td></tr>
 <tr class="separator:a820b418a77ffef1d5139393409a580e3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a43ca8261d317e87c4367da83427a9716" id="r_a43ca8261d317e87c4367da83427a9716"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43ca8261d317e87c4367da83427a9716">digest_block</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="structcbdc_1_1atomizer_1_1block.html">cbdc::atomizer::block</a> &amp;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">blk</a>) -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a></td></tr>
+<tr class="memitem:a43ca8261d317e87c4367da83427a9716" id="r_a43ca8261d317e87c4367da83427a9716"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43ca8261d317e87c4367da83427a9716">digest_block</a> (const <a class="el" href="structcbdc_1_1atomizer_1_1block.html">cbdc::atomizer::block</a> &amp;blk) -&gt; bool</td></tr>
 <tr class="memdesc:a43ca8261d317e87c4367da83427a9716"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates records to reflect changes from a new, contiguous transaction block from the atomizer.  <br /></td></tr>
 <tr class="separator:a43ca8261d317e87c4367da83427a9716"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3e51851423cecb272b2b7b689318f67b" id="r_a3e51851423cecb272b2b7b689318f67b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e51851423cecb272b2b7b689318f67b">best_block_height</a> () <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint64_t</a></td></tr>
+<tr class="memitem:a3e51851423cecb272b2b7b689318f67b" id="r_a3e51851423cecb272b2b7b689318f67b"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e51851423cecb272b2b7b689318f67b">best_block_height</a> () const -&gt; uint64_t</td></tr>
 <tr class="memdesc:a3e51851423cecb272b2b7b689318f67b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the height of the most recently digested block.  <br /></td></tr>
 <tr class="separator:a3e51851423cecb272b2b7b689318f67b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -169,10 +169,10 @@ Public Member Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::shard::shard::best_block_height </td>
+          <td class="memname">auto cbdc::shard::shard::best_block_height </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"></span></td><td>)</td>
-          <td> const -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint64_t</a></td>
+          <td> const -&gt; uint64_t</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -191,10 +191,10 @@ Public Member Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::shard::shard::digest_block </td>
+          <td class="memname">auto cbdc::shard::shard::digest_block </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="structcbdc_1_1atomizer_1_1block.html">cbdc::atomizer::block</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>blk</em></span></td><td>)</td>
-          <td> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a></td>
+          <td class="paramtype">const <a class="el" href="structcbdc_1_1atomizer_1_1block.html">cbdc::atomizer::block</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>blk</em></span></td><td>)</td>
+          <td> -&gt; bool</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -210,8 +210,6 @@ Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="shard_8cpp_source.html#l00057">57</a> of file <a class="el" href="shard_8cpp_source.html">shard.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>.</p>
-
 </div>
 </div>
 <a id="a820b418a77ffef1d5139393409a580e3" name="a820b418a77ffef1d5139393409a580e3"></a>
@@ -221,7 +219,7 @@ Public Member Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::shard::shard::digest_transaction </td>
+          <td class="memname">auto cbdc::shard::shard::digest_transaction </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structcbdc_1_1transaction_1_1compact__tx.html">transaction::compact_tx</a></td>          <td class="paramname"><span class="paramname"><em>tx</em></span></td><td>)</td>
           <td> -&gt; std::variant&lt;<a class="el" href="structcbdc_1_1atomizer_1_1tx__notify__request.html">atomizer::tx_notify_request</a>, <a class="el" href="classcbdc_1_1watchtower_1_1tx__error.html">watchtower::tx_error</a>&gt;</td>
@@ -240,7 +238,7 @@ Public Member Functions</h2></td></tr>
 
 <p class="definition">Definition at line <a class="el" href="shard_8cpp_source.html#l00105">105</a> of file <a class="el" href="shard_8cpp_source.html">shard.cpp</a>.</p>
 
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>, and <a class="el" href="uhs_2atomizer_2atomizer_2messages_8hpp_source.html#l00028">cbdc::atomizer::tx_notify_request::m_attestations</a>.</p>
+<p class="reference">References <a class="el" href="uhs_2atomizer_2atomizer_2messages_8hpp_source.html#l00028">cbdc::atomizer::tx_notify_request::m_attestations</a>, <a class="el" href="uhs_2atomizer_2atomizer_2messages_8hpp_source.html#l00030">cbdc::atomizer::tx_notify_request::m_block_height</a>, and <a class="el" href="uhs_2atomizer_2atomizer_2messages_8hpp_source.html#l00025">cbdc::atomizer::tx_notify_request::m_tx</a>.</p>
 
 </div>
 </div>
@@ -251,9 +249,9 @@ Public Member Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::shard::shard::open_db </td>
+          <td class="memname">auto cbdc::shard::shard::open_db </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>db_dir</em></span></td><td>)</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>db_dir</em></span></td><td>)</td>
           <td> -&gt; std::optional&lt;std::string&gt;</td>
         </tr>
       </table>
@@ -269,8 +267,6 @@ Public Member Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>nullopt if the shard successfully opened the database. Otherwise, returns the error message. </dd></dl>
 
 <p class="definition">Definition at line <a class="el" href="shard_8cpp_source.html#l00014">14</a> of file <a class="el" href="shard_8cpp_source.html">shard.cpp</a>.</p>
-
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>.</p>
 
 </div>
 </div>

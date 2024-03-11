@@ -128,16 +128,16 @@ Data Fields</h2></td></tr>
 <tr class="memitem:ae029152b9829a2d8cadbbbbb14c4aeeb" id="r_ae029152b9829a2d8cadbbbbb14c4aeeb"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structcbdc_1_1parsec_1_1agent_1_1runner_1_1evm__log.html">evm_log</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae029152b9829a2d8cadbbbbb14c4aeeb">m_logs</a> {}</td></tr>
 <tr class="memdesc:ae029152b9829a2d8cadbbbbb14c4aeeb"><td class="mdescLeft">&#160;</td><td class="mdescRight">List of logs emitted during transaction.  <br /></td></tr>
 <tr class="separator:ae029152b9829a2d8cadbbbbb14c4aeeb"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad3012568f48696b4f445eb4550262131" id="r_ad3012568f48696b4f445eb4550262131"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint8_t</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3012568f48696b4f445eb4550262131">m_output_data</a> {}</td></tr>
+<tr class="memitem:ad3012568f48696b4f445eb4550262131" id="r_ad3012568f48696b4f445eb4550262131"><td class="memItemLeft" align="right" valign="top">std::vector&lt; uint8_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3012568f48696b4f445eb4550262131">m_output_data</a> {}</td></tr>
 <tr class="memdesc:ad3012568f48696b4f445eb4550262131"><td class="mdescLeft">&#160;</td><td class="mdescRight">EVM output data.  <br /></td></tr>
 <tr class="separator:ad3012568f48696b4f445eb4550262131"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6e58c71b04325a8ab69aa35c69af3886" id="r_a6e58c71b04325a8ab69aa35c69af3886"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classcbdc_1_1parsec_1_1agent_1_1runner_1_1interface.html#ad281d7a5c2939bdb4bad95fc40d441cd">cbdc::parsec::agent::runner::interface::ticket_number_type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e58c71b04325a8ab69aa35c69af3886">m_ticket_number</a> {}</td></tr>
 <tr class="memdesc:a6e58c71b04325a8ab69aa35c69af3886"><td class="mdescLeft">&#160;</td><td class="mdescRight">Ticket number that ran this TX - needed to map to pretend blocks.  <br /></td></tr>
 <tr class="separator:a6e58c71b04325a8ab69aa35c69af3886"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a55457d963097d1269ad974d8910f5f57" id="r_a55457d963097d1269ad974d8910f5f57"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint64_t</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55457d963097d1269ad974d8910f5f57">m_timestamp</a> {}</td></tr>
+<tr class="memitem:a55457d963097d1269ad974d8910f5f57" id="r_a55457d963097d1269ad974d8910f5f57"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55457d963097d1269ad974d8910f5f57">m_timestamp</a> {}</td></tr>
 <tr class="memdesc:a55457d963097d1269ad974d8910f5f57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Timestamp of the transaction - needed to provide a timestamp in pretend blocks.  <br /></td></tr>
 <tr class="separator:a55457d963097d1269ad974d8910f5f57"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab716004b8cdbd69e3fb9d55d42c24db7" id="r_ab716004b8cdbd69e3fb9d55d42c24db7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab716004b8cdbd69e3fb9d55d42c24db7">m_success</a> {<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">false</a>}</td></tr>
+<tr class="memitem:ab716004b8cdbd69e3fb9d55d42c24db7" id="r_ab716004b8cdbd69e3fb9d55d42c24db7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab716004b8cdbd69e3fb9d55d42c24db7">m_success</a> {false}</td></tr>
 <tr class="separator:ab716004b8cdbd69e3fb9d55d42c24db7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -208,7 +208,7 @@ Data Fields</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::vector&lt;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint8_t</a>&gt; cbdc::parsec::agent::runner::evm_tx_receipt::m_output_data {}</td>
+          <td class="memname">std::vector&lt;uint8_t&gt; cbdc::parsec::agent::runner::evm_tx_receipt::m_output_data {}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -226,7 +226,7 @@ Data Fields</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a> cbdc::parsec::agent::runner::evm_tx_receipt::m_success {<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">false</a>}</td>
+          <td class="memname">bool cbdc::parsec::agent::runner::evm_tx_receipt::m_success {false}</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -262,7 +262,7 @@ Data Fields</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint64_t</a> cbdc::parsec::agent::runner::evm_tx_receipt::m_timestamp {}</td>
+          <td class="memname">uint64_t cbdc::parsec::agent::runner::evm_tx_receipt::m_timestamp {}</td>
         </tr>
       </table>
 </div><div class="memdoc">

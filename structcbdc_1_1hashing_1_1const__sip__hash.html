@@ -114,11 +114,11 @@ Inheritance diagram for cbdc::hashing::const_sip_hash&lt; T &gt;:</div>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a3823ba48fb422a7c2db193c6f5dabb3e" id="r_a3823ba48fb422a7c2db193c6f5dabb3e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3823ba48fb422a7c2db193c6f5dabb3e">operator()</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">T</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> &amp;tx) <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">noexcept</a> -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a></td></tr>
+<tr class="memitem:a3823ba48fb422a7c2db193c6f5dabb3e" id="r_a3823ba48fb422a7c2db193c6f5dabb3e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3823ba48fb422a7c2db193c6f5dabb3e">operator()</a> (T const &amp;tx) const noexcept -&gt; size_t</td></tr>
 <tr class="separator:a3823ba48fb422a7c2db193c6f5dabb3e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><div class="compoundTemplParams">template&lt;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">class</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">T</a>&gt;<br />
+<div class="textblock"><div class="compoundTemplParams">template&lt;class T&gt;<br />
 struct cbdc::hashing::const_sip_hash&lt; T &gt;</div><p>SipHash function to generate STL data structure hash keys for system IDs. </p>
 <p>[TODO: Uses randomly generated initialization keys to insure that colliding values will differ from run to run.] For transaction data that comes from users, it is important to key data in sets and hashmaps non-deterministically. Otherwise, malicious actors might pre-calculate colliding values and spam the system with them to cripple performance. </p><dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
@@ -135,16 +135,16 @@ struct cbdc::hashing::const_sip_hash&lt; T &gt;</div><p>SipHash function to gene
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">class</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">T</a> &gt; </div>
+template&lt;class T &gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> <a class="el" href="structcbdc_1_1hashing_1_1const__sip__hash.html">cbdc::hashing::const_sip_hash</a>&lt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">T</a> &gt;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">::operator</a>() </td>
+          <td class="memname">auto <a class="el" href="structcbdc_1_1hashing_1_1const__sip__hash.html">cbdc::hashing::const_sip_hash</a>&lt; T &gt;::operator() </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">T</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>tx</em></span></td><td>)</td>
-          <td> const -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">size_t</a> </td>
+          <td class="paramtype">T const &amp;</td>          <td class="paramname"><span class="paramname"><em>tx</em></span></td><td>)</td>
+          <td> const -&gt; size_t </td>
         </tr>
       </table>
   </td>
@@ -155,8 +155,6 @@ template&lt;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea
 </div><div class="memdoc">
 
 <p class="definition">Definition at line <a class="el" href="hashmap_8hpp_source.html#l00029">29</a> of file <a class="el" href="hashmap_8hpp_source.html">hashmap.hpp</a>.</p>
-
-<p class="reference">References <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">cbdc::array</a>.</p>
 
 </div>
 </div>

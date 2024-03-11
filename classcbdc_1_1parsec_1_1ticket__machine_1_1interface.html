@@ -120,31 +120,31 @@ Public Types</h2></td></tr>
 <tr class="memitem:a82f9b42a1793d92382f5f45731d765fa" id="r_a82f9b42a1793d92382f5f45731d765fa"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a82f9b42a1793d92382f5f45731d765fa">error_code</a> : uint8_t </td></tr>
 <tr class="memdesc:a82f9b42a1793d92382f5f45731d765fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Error codes returned by the ticket machine.  <a href="#a82f9b42a1793d92382f5f45731d765fa">More...</a><br /></td></tr>
 <tr class="separator:a82f9b42a1793d92382f5f45731d765fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abbeefae6e040cbab508424631b22a4c6" id="r_abbeefae6e040cbab508424631b22a4c6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">using</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abbeefae6e040cbab508424631b22a4c6">ticket_number_range_type</a> = std::pair&lt;<a class="el" href="namespacecbdc_1_1parsec_1_1ticket__machine.html#a3d84ba176554acc65cdda972ad7accca">ticket_number_type</a>, <a class="el" href="namespacecbdc_1_1parsec_1_1ticket__machine.html#a3d84ba176554acc65cdda972ad7accca">ticket_number_type</a>&gt;</td></tr>
+<tr class="memitem:abbeefae6e040cbab508424631b22a4c6" id="r_abbeefae6e040cbab508424631b22a4c6"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abbeefae6e040cbab508424631b22a4c6">ticket_number_range_type</a> = std::pair&lt;<a class="el" href="namespacecbdc_1_1parsec_1_1ticket__machine.html#a3d84ba176554acc65cdda972ad7accca">ticket_number_type</a>, <a class="el" href="namespacecbdc_1_1parsec_1_1ticket__machine.html#a3d84ba176554acc65cdda972ad7accca">ticket_number_type</a>&gt;</td></tr>
 <tr class="memdesc:abbeefae6e040cbab508424631b22a4c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return value from the ticket machine in the success case.  <br /></td></tr>
 <tr class="separator:abbeefae6e040cbab508424631b22a4c6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9cb8b290b54b37a28cc5424502f0392a" id="r_a9cb8b290b54b37a28cc5424502f0392a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">using</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9cb8b290b54b37a28cc5424502f0392a">get_ticket_number_return_type</a> = std::variant&lt;<a class="el" href="#abbeefae6e040cbab508424631b22a4c6">ticket_number_range_type</a>, <a class="el" href="#a82f9b42a1793d92382f5f45731d765fa">error_code</a>&gt;</td></tr>
+<tr class="memitem:a9cb8b290b54b37a28cc5424502f0392a" id="r_a9cb8b290b54b37a28cc5424502f0392a"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9cb8b290b54b37a28cc5424502f0392a">get_ticket_number_return_type</a> = std::variant&lt;<a class="el" href="#abbeefae6e040cbab508424631b22a4c6">ticket_number_range_type</a>, <a class="el" href="#a82f9b42a1793d92382f5f45731d765fa">error_code</a>&gt;</td></tr>
 <tr class="memdesc:a9cb8b290b54b37a28cc5424502f0392a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return value from the ticket machine.  <br /></td></tr>
 <tr class="separator:a9cb8b290b54b37a28cc5424502f0392a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a45e843c6b66fbc2ec028dc1af0c58571" id="r_a45e843c6b66fbc2ec028dc1af0c58571"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">using</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a45e843c6b66fbc2ec028dc1af0c58571">get_ticket_number_callback_type</a> = std::function&lt;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>(<a class="el" href="#a9cb8b290b54b37a28cc5424502f0392a">get_ticket_number_return_type</a>)&gt;</td></tr>
+<tr class="memitem:a45e843c6b66fbc2ec028dc1af0c58571" id="r_a45e843c6b66fbc2ec028dc1af0c58571"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a45e843c6b66fbc2ec028dc1af0c58571">get_ticket_number_callback_type</a> = std::function&lt;void(<a class="el" href="#a9cb8b290b54b37a28cc5424502f0392a">get_ticket_number_return_type</a>)&gt;</td></tr>
 <tr class="memdesc:a45e843c6b66fbc2ec028dc1af0c58571"><td class="mdescLeft">&#160;</td><td class="mdescRight">Callback function type for asynchronously handling ticket number requests.  <br /></td></tr>
 <tr class="separator:a45e843c6b66fbc2ec028dc1af0c58571"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:abe0a2cbddb845b416833abb49e19c17b" id="r_abe0a2cbddb845b416833abb49e19c17b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">virtual</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe0a2cbddb845b416833abb49e19c17b">~interface</a> ()=<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">default</a></td></tr>
+<tr class="memitem:abe0a2cbddb845b416833abb49e19c17b" id="r_abe0a2cbddb845b416833abb49e19c17b"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe0a2cbddb845b416833abb49e19c17b">~interface</a> ()=default</td></tr>
 <tr class="separator:abe0a2cbddb845b416833abb49e19c17b"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a54d3f5a1ff236ef58a6841503ef19f58" id="r_a54d3f5a1ff236ef58a6841503ef19f58"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a54d3f5a1ff236ef58a6841503ef19f58">interface</a> ()=<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">default</a></td></tr>
+<tr class="memitem:a54d3f5a1ff236ef58a6841503ef19f58" id="r_a54d3f5a1ff236ef58a6841503ef19f58"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a54d3f5a1ff236ef58a6841503ef19f58">interface</a> ()=default</td></tr>
 <tr class="separator:a54d3f5a1ff236ef58a6841503ef19f58"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a082ba7fe11cc073e47b53eaa1553e9ec" id="r_a082ba7fe11cc073e47b53eaa1553e9ec"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a082ba7fe11cc073e47b53eaa1553e9ec">interface</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;)=<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">delete</a></td></tr>
+<tr class="memitem:a082ba7fe11cc073e47b53eaa1553e9ec" id="r_a082ba7fe11cc073e47b53eaa1553e9ec"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a082ba7fe11cc073e47b53eaa1553e9ec">interface</a> (const <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;)=delete</td></tr>
 <tr class="separator:a082ba7fe11cc073e47b53eaa1553e9ec"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aee610dd3082d35e3d8653e0357039570" id="r_aee610dd3082d35e3d8653e0357039570"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee610dd3082d35e3d8653e0357039570">operator=</a> (<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;) -&gt; <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;=<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">delete</a></td></tr>
+<tr class="memitem:aee610dd3082d35e3d8653e0357039570" id="r_aee610dd3082d35e3d8653e0357039570"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee610dd3082d35e3d8653e0357039570">operator=</a> (const <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;) -&gt; <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;=delete</td></tr>
 <tr class="separator:aee610dd3082d35e3d8653e0357039570"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ab6e2cfe6d7bea8a1b692d9a8d6078579" id="r_ab6e2cfe6d7bea8a1b692d9a8d6078579"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab6e2cfe6d7bea8a1b692d9a8d6078579">interface</a> (<a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;&amp;)=<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">delete</a></td></tr>
+<tr class="memitem:ab6e2cfe6d7bea8a1b692d9a8d6078579" id="r_ab6e2cfe6d7bea8a1b692d9a8d6078579"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab6e2cfe6d7bea8a1b692d9a8d6078579">interface</a> (<a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;&amp;)=delete</td></tr>
 <tr class="separator:ab6e2cfe6d7bea8a1b692d9a8d6078579"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad6e09e70501fc610fb358a7297bf78c7" id="r_ad6e09e70501fc610fb358a7297bf78c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6e09e70501fc610fb358a7297bf78c7">operator=</a> (<a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;&amp;) -&gt; <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;=<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">delete</a></td></tr>
+<tr class="memitem:ad6e09e70501fc610fb358a7297bf78c7" id="r_ad6e09e70501fc610fb358a7297bf78c7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6e09e70501fc610fb358a7297bf78c7">operator=</a> (<a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;&amp;) -&gt; <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;=delete</td></tr>
 <tr class="separator:ad6e09e70501fc610fb358a7297bf78c7"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a01e2b89441d98900c82843090eb46b9f" id="r_a01e2b89441d98900c82843090eb46b9f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">virtual</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a01e2b89441d98900c82843090eb46b9f">get_ticket_number</a> (<a class="el" href="#a45e843c6b66fbc2ec028dc1af0c58571">get_ticket_number_callback_type</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">result_callback</a>) -&gt; <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a>=0</td></tr>
+<tr class="memitem:a01e2b89441d98900c82843090eb46b9f" id="r_a01e2b89441d98900c82843090eb46b9f"><td class="memItemLeft" align="right" valign="top">virtual auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a01e2b89441d98900c82843090eb46b9f">get_ticket_number</a> (<a class="el" href="#a45e843c6b66fbc2ec028dc1af0c58571">get_ticket_number_callback_type</a> result_callback) -&gt; bool=0</td></tr>
 <tr class="memdesc:a01e2b89441d98900c82843090eb46b9f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Asynchronously returns a new range of ticket numbers.  <br /></td></tr>
 <tr class="separator:a01e2b89441d98900c82843090eb46b9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
@@ -161,7 +161,7 @@ Public Member Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">using</a> <a class="el" href="#a45e843c6b66fbc2ec028dc1af0c58571">cbdc::parsec::ticket_machine::interface::get_ticket_number_callback_type</a> = std::function&lt;<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">void</a>(<a class="el" href="#a9cb8b290b54b37a28cc5424502f0392a">get_ticket_number_return_type</a>)&gt;</td>
+          <td class="memname">using <a class="el" href="#a45e843c6b66fbc2ec028dc1af0c58571">cbdc::parsec::ticket_machine::interface::get_ticket_number_callback_type</a> = std::function&lt;void(<a class="el" href="#a9cb8b290b54b37a28cc5424502f0392a">get_ticket_number_return_type</a>)&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -179,7 +179,7 @@ Public Member Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">using</a> <a class="el" href="#a9cb8b290b54b37a28cc5424502f0392a">cbdc::parsec::ticket_machine::interface::get_ticket_number_return_type</a> = std::variant&lt;<a class="el" href="#abbeefae6e040cbab508424631b22a4c6">ticket_number_range_type</a>, <a class="el" href="#a82f9b42a1793d92382f5f45731d765fa">error_code</a>&gt;</td>
+          <td class="memname">using <a class="el" href="#a9cb8b290b54b37a28cc5424502f0392a">cbdc::parsec::ticket_machine::interface::get_ticket_number_return_type</a> = std::variant&lt;<a class="el" href="#abbeefae6e040cbab508424631b22a4c6">ticket_number_range_type</a>, <a class="el" href="#a82f9b42a1793d92382f5f45731d765fa">error_code</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -198,7 +198,7 @@ Public Member Functions</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">using</a> <a class="el" href="#abbeefae6e040cbab508424631b22a4c6">cbdc::parsec::ticket_machine::interface::ticket_number_range_type</a> = std::pair&lt;<a class="el" href="namespacecbdc_1_1parsec_1_1ticket__machine.html#a3d84ba176554acc65cdda972ad7accca">ticket_number_type</a>, <a class="el" href="namespacecbdc_1_1parsec_1_1ticket__machine.html#a3d84ba176554acc65cdda972ad7accca">ticket_number_type</a>&gt;</td>
+          <td class="memname">using <a class="el" href="#abbeefae6e040cbab508424631b22a4c6">cbdc::parsec::ticket_machine::interface::ticket_number_range_type</a> = std::pair&lt;<a class="el" href="namespacecbdc_1_1parsec_1_1ticket__machine.html#a3d84ba176554acc65cdda972ad7accca">ticket_number_type</a>, <a class="el" href="namespacecbdc_1_1parsec_1_1ticket__machine.html#a3d84ba176554acc65cdda972ad7accca">ticket_number_type</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -221,7 +221,7 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">enum</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">class</a> <a class="el" href="#a82f9b42a1793d92382f5f45731d765fa">cbdc::parsec::ticket_machine::interface::error_code</a> : <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">uint8_t</a></td>
+          <td class="memname">enum class <a class="el" href="#a82f9b42a1793d92382f5f45731d765fa">cbdc::parsec::ticket_machine::interface::error_code</a> : uint8_t</td>
         </tr>
       </table>
   </td>
@@ -248,7 +248,7 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">virtual</a> cbdc::parsec::ticket_machine::interface::~interface </td>
+          <td class="memname">virtual cbdc::parsec::ticket_machine::interface::~interface </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"></span></td><td>)</td>
           <td></td>
@@ -300,7 +300,7 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="memname">cbdc::parsec::ticket_machine::interface::interface </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;</td>          <td class="paramname"><span class="paramname"></span></td><td>)</td>
+          <td class="paramtype">const <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;</td>          <td class="paramname"><span class="paramname"></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -349,10 +349,10 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">virtual</a> <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::ticket_machine::interface::get_ticket_number </td>
+          <td class="memname">virtual auto cbdc::parsec::ticket_machine::interface::get_ticket_number </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="#a45e843c6b66fbc2ec028dc1af0c58571">get_ticket_number_callback_type</a></td>          <td class="paramname"><span class="paramname"><em>result_callback</em></span></td><td>)</td>
-          <td> -&gt;  <a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">bool</a></td>
+          <td> -&gt;  bool</td>
         </tr>
       </table>
   </td>
@@ -385,10 +385,10 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::ticket_machine::interface::operator= </td>
+          <td class="memname">auto cbdc::parsec::ticket_machine::interface::operator= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">const</a> <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;</td>          <td class="paramname"><span class="paramname"></span></td><td>)</td>
-          <td> -&gt;  <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;=<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">delete</a></td>
+          <td class="paramtype">const <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;</td>          <td class="paramname"><span class="paramname"></span></td><td>)</td>
+          <td> -&gt;  <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;=delete</td>
         </tr>
       </table>
   </td>
@@ -410,10 +410,10 @@ Public Member Functions</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">auto</a> cbdc::parsec::ticket_machine::interface::operator= </td>
+          <td class="memname">auto cbdc::parsec::ticket_machine::interface::operator= </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;&amp;</td>          <td class="paramname"><span class="paramname"></span></td><td>)</td>
-          <td> -&gt;  <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;=<a class="el" href="namespacecbdc.html#a8e2f365d0bb01c7a66882ed33eea9e4eaf1f713c9e000f5d3f280adbd124df4f5">delete</a></td>
+          <td> -&gt;  <a class="el" href="classcbdc_1_1parsec_1_1ticket__machine_1_1interface.html">interface</a> &amp;=delete</td>
         </tr>
       </table>
   </td>
